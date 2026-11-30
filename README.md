@@ -43,8 +43,6 @@ modules) is in the separate Generators project. It builds and runs in the dev cl
 
 ## Known issues / not done
 
-- Isotopic Centrifuge does not convert UF6 into fissile fuel (recipe cache / chemical lookup, under investigation).
-- QIO frequencies and Robits belong to a player UUID; dev clients that get a new random name per launch lose ownership.
 - Not implemented: recipe viewer integrations (JEI/EMI), holiday variants, QIO per-slot and lit models, `RenderArmEvent`,
   dedicated-server recipe sync, item entity fluid motion.
 
