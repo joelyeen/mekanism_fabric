@@ -53,3 +53,7 @@ modules) is in the separate Generators project. It builds and runs in the dev cl
 This project is released under the MIT License (see `LICENSE`).
 Mekanism is created by Aidan C. Brady and the Mekanism contributors. Code ported from
 Mekanism remains under its original MIT license; see `NOTICE.md`.
+
+## AI Disclosure
+
+This project was made entirely with claude.

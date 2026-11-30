@@ -11,6 +11,7 @@ cp -r "$M/src/datagen/generated/mekanism/assets/." "$R/assets/"
 cp -r "$M/src/datagen/generated/mekanism/data/." "$R/data/"
 mkdir -p "$R/META-INF/services"
 cp "$M/src/main/resources/META-INF/services/"* "$R/META-INF/services/"
+rm -f "$R/assets/mekanism/lang/ry_UA.json"  # case-insensitive duplicate of ry_ua.json (breaks Windows/macOS checkouts)
 python3 -I "$T/convert-data.py" "$R/data"
 python3 -I "$T/convert-assets.py" "$R/assets/mekanism"
 python3 -I "$T/convert-models.py" "$R/assets/mekanism"
