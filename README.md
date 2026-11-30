@@ -43,8 +43,6 @@ modules) is in the separate Generators project. It builds and runs in the dev cl
 
 ## Known issues / not done
 
-- Isotopic Centrifuge does not convert UF6 into fissile fuel (recipe cache / chemical lookup, under investigation).
-- QIO frequencies and Robits belong to a player UUID; dev clients that get a new random name per launch lose ownership.
 - Not implemented: recipe viewer integrations (JEI/EMI), holiday variants, QIO per-slot and lit models, `RenderArmEvent`,
   dedicated-server recipe sync, item entity fluid motion.
 
@@ -53,3 +51,7 @@ modules) is in the separate Generators project. It builds and runs in the dev cl
 This project is released under the MIT License (see `LICENSE`).
 Mekanism is created by Aidan C. Brady and the Mekanism contributors. Code ported from
 Mekanism remains under its original MIT license; see `NOTICE.md`.
+
+## AI Disclosure
+
+This project was made entirely with claude.
