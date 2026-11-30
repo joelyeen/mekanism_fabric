@@ -1,0 +1,230 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "mekanism:module_type",
+    "cases": [
+      {
+        "when": "mekanism:attack_amplification_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/attack_amplification_unit"
+        }
+      },
+      {
+        "when": "mekanism:blasting_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/blasting_unit"
+        }
+      },
+      {
+        "when": "mekanism:charge_distribution_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/charge_distribution_unit"
+        }
+      },
+      {
+        "when": "mekanism:color_modulation_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/color_modulation_unit"
+        }
+      },
+      {
+        "when": "mekanism:dosimeter_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/dosimeter_unit"
+        }
+      },
+      {
+        "when": "mekanism:electrolytic_breathing_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/electrolytic_breathing_unit"
+        }
+      },
+      {
+        "when": "mekanism:elytra_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/elytra_unit"
+        }
+      },
+      {
+        "when": "mekanism:energy_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/energy_unit"
+        }
+      },
+      {
+        "when": "mekanism:excavation_escalation_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/excavation_escalation_unit"
+        }
+      },
+      {
+        "when": "mekanism:farming_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/farming_unit"
+        }
+      },
+      {
+        "when": "mekanism:fortune_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/fortune_unit"
+        }
+      },
+      {
+        "when": "mekanism:frost_walker_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/frost_walker_unit"
+        }
+      },
+      {
+        "when": "mekanism:geiger_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/geiger_unit"
+        }
+      },
+      {
+        "when": "mekanism:gravitational_modulating_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/gravitational_modulating_unit"
+        }
+      },
+      {
+        "when": "mekanism:gyroscopic_stabilization_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/gyroscopic_stabilization_unit"
+        }
+      },
+      {
+        "when": "mekanism:hydraulic_propulsion_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/hydraulic_propulsion_unit"
+        }
+      },
+      {
+        "when": "mekanism:hydrostatic_repulsor_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/hydrostatic_repulsor_unit"
+        }
+      },
+      {
+        "when": "mekanism:inhalation_purification_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/inhalation_purification_unit"
+        }
+      },
+      {
+        "when": "mekanism:jetpack_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/jetpack_unit"
+        }
+      },
+      {
+        "when": "mekanism:laser_dissipation_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/laser_dissipation_unit"
+        }
+      },
+      {
+        "when": "mekanism:locomotive_boosting_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/locomotive_boosting_unit"
+        }
+      },
+      {
+        "when": "mekanism:magnetic_attraction_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/magnetic_attraction_unit"
+        }
+      },
+      {
+        "when": "mekanism:motorized_servo_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/motorized_servo_unit"
+        }
+      },
+      {
+        "when": "mekanism:nutritional_injection_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/nutritional_injection_unit"
+        }
+      },
+      {
+        "when": "mekanism:radiation_shielding_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/radiation_shielding_unit"
+        }
+      },
+      {
+        "when": "mekanism:shearing_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/shearing_unit"
+        }
+      },
+      {
+        "when": "mekanism:silk_touch_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/silk_touch_unit"
+        }
+      },
+      {
+        "when": "mekanism:soul_surfer_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/soul_surfer_unit"
+        }
+      },
+      {
+        "when": "mekanism:teleportation_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/teleportation_unit"
+        }
+      },
+      {
+        "when": "mekanism:vein_mining_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/vein_mining_unit"
+        }
+      },
+      {
+        "when": "mekanism:vision_enhancement_unit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "mekanism:item/module/vision_enhancement_unit"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "mekanism:item/module/generic_unit"
+    }
+  }
+}

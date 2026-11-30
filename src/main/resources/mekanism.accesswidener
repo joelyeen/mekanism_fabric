@@ -1,0 +1,147 @@
+accessWidener v2 official
+
+# Lets DeferredHolder implement Holder (vanilla seals it)
+extendable class net/minecraft/core/Holder
+
+# Vanilla members Mekanism calls that are protected
+accessible method net/minecraft/world/entity/player/Player closeContainer ()V
+accessible method net/minecraft/world/level/block/Block popExperience (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;I)V
+accessible method net/minecraft/world/entity/Entity isInvulnerableToBase (Lnet/minecraft/world/damagesource/DamageSource;)Z
+accessible method net/minecraft/world/level/biome/Biome getTemperature (Lnet/minecraft/core/BlockPos;I)F
+accessible field net/minecraft/world/effect/MobEffectInstance hiddenEffect Lnet/minecraft/world/effect/MobEffectInstance;
+accessible method net/minecraft/world/effect/MobEffectInstance tickDownDuration ()V
+accessible method net/minecraft/world/effect/MobEffectInstance setDetailsFrom (Lnet/minecraft/world/effect/MobEffectInstance;)V
+accessible method net/minecraft/core/particles/SimpleParticleType <init> (Z)V
+accessible field net/minecraft/world/item/BucketItem content Lnet/minecraft/world/level/material/Fluid;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties lightEmission Ljava/util/function/ToIntFunction;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase destroySpeed F
+accessible field net/minecraft/server/network/ServerGamePacketListenerImpl aboveGroundTickCount I
+accessible method net/minecraft/world/entity/Entity playStepSound (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V
+
+# From the 26.3 private-member dump
+accessible field net/minecraft/world/level/levelgen/placement/FeaturePlacer level Lnet/minecraft/world/level/WorldGenLevel;
+accessible field net/minecraft/world/level/levelgen/placement/FeaturePlacer generator Lnet/minecraft/world/level/chunk/ChunkGenerator;
+accessible field net/minecraft/world/level/levelgen/placement/FeaturePlacer positions Ljava/util/List;
+accessible field net/minecraft/world/level/levelgen/placement/FeaturePlacer modifierIndices Lit/unimi/dsi/fastutil/ints/IntList;
+accessible field net/minecraft/world/level/levelgen/placement/FeaturePlacer modifiedPositions Ljava/util/List;
+accessible field net/minecraft/server/level/ChunkMap playerMap Lnet/minecraft/server/level/PlayerMap;
+accessible field net/minecraft/world/level/chunk/ChunkGenerator featuresPerStep Ljava/util/function/Supplier;
+accessible field net/minecraft/world/item/crafting/ShapedRecipe pattern Lnet/minecraft/world/item/crafting/ShapedRecipePattern;
+accessible field net/minecraft/world/item/crafting/ShapedRecipe result Lnet/minecraft/world/item/ItemStackTemplate;
+accessible field net/minecraft/world/entity/LivingEntity effectsDirty Z
+accessible method net/minecraft/world/entity/LivingEntity refreshDirtyAttributes ()V
+accessible field net/minecraft/world/level/block/entity/trialspawner/TrialSpawnerStateData TAG_SPAWN_DATA Ljava/lang/String;
+accessible field net/minecraft/world/level/ServerExplosion fire Z
+accessible method net/minecraft/world/level/ServerExplosion calculateExplodedPositions ()Ljava/util/List;
+accessible method net/minecraft/world/level/ServerExplosion hurtEntities ()V
+accessible method net/minecraft/world/level/ServerExplosion interactWithBlocks (Ljava/util/List;)V
+accessible method net/minecraft/world/level/ServerExplosion createFire (Ljava/util/List;)V
+accessible method net/minecraft/world/level/ServerExplosion interactsWithBlocks ()Z
+accessible method net/minecraft/world/level/block/entity/ChestBlockEntity playSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/sounds/SoundEvent;)V
+accessible field net/minecraft/world/item/crafting/RecipeManager recipes Lnet/minecraft/world/item/crafting/RecipeMap;
+accessible method net/minecraft/resources/Identifier validNamespaceChar (C)Z
+
+# Added for the next compile pass
+accessible field net/minecraft/world/item/crafting/Ingredient values Lnet/minecraft/core/HolderSet;
+accessible field net/minecraft/world/level/Level DEFAULT_EXPLOSION_BLOCK_PARTICLES Lnet/minecraft/util/random/WeightedList;
+accessible method net/minecraft/world/entity/player/Player playStepSound (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V
+accessible field net/minecraft/commands/CommandSourceStack source Lnet/minecraft/commands/CommandSource;
+accessible method net/minecraft/world/phys/AABB getDirection (Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;[DLnet/minecraft/core/Direction;DDD)Lnet/minecraft/core/Direction;
+accessible method net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity createExperience (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;IF)V
+accessible method net/minecraft/core/dispenser/ShearsDispenseItemBehavior tryShearBeehive (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/BlockPos;)Z
+accessible field net/minecraft/world/level/material/MapColor MATERIAL_COLORS [Lnet/minecraft/world/level/material/MapColor;
+accessible method net/minecraft/world/entity/item/ItemEntity setFluidMovement (D)V
+accessible method net/minecraft/world/entity/LivingEntity jumpOutOfFluid (D)V
+accessible method net/minecraft/world/level/levelgen/feature/AbstractOreFeature shouldSkipAirCheck (Lnet/minecraft/util/RandomSource;F)Z
+extendable method net/minecraft/world/level/levelgen/feature/AbstractOreFeature size ()I
+extendable method net/minecraft/world/level/levelgen/feature/AbstractOreFeature discardChanceOnAirExposure ()F
+accessible method net/minecraft/world/entity/Entity isInRain ()Z
+accessible method net/minecraft/server/network/ServerConfigurationPacketListenerImpl finishCurrentTask (Lnet/minecraft/server/network/ConfigurationTask$Type;)V
+accessible field net/minecraft/world/item/crafting/SingleItemRecipe commonInfo Lnet/minecraft/world/item/crafting/Recipe$CommonInfo;
+accessible method net/minecraft/world/item/crafting/SingleItemRecipe result ()Lnet/minecraft/world/item/ItemStackTemplate;
+
+# Client: recipe book, container screen, render state (generated from api-dump by tools/awgen.py)
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent recipeBookPage Lnet/minecraft/client/gui/screens/recipebook/RecipeBookPage;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent magnifierIconPlacement Lnet/minecraft/client/gui/navigation/ScreenRectangle;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent tabButtons Ljava/util/List;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent searchBox Lnet/minecraft/client/gui/components/EditBox;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent book Lnet/minecraft/client/ClientRecipeBook;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent time F
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent ghostSlots Lnet/minecraft/client/gui/screens/recipebook/GhostSlots;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookTabButton tabInfo Lnet/minecraft/client/gui/screens/recipebook/RecipeBookComponent$TabInfo;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookTabButton selected Z
+accessible field net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent slotSelectTime Lnet/minecraft/client/gui/screens/recipebook/SlotSelectTime;
+accessible field net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent ITEM_RENDER_SCALE F
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen quickCraftingType I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen quickCraftingButton I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen skipNextRelease Z
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen lastQuickMoved Lnet/minecraft/world/item/ItemStack;
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen lastClickSlot Lnet/minecraft/world/inventory/Slot;
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen doubleclick Z
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen SLOT_HIGHLIGHT_FRONT_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen SLOT_HIGHLIGHT_BACK_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState specialRenderer Lnet/minecraft/client/renderer/special/SpecialModelRenderer;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState specialRendererTransformation Lorg/joml/Matrix4fc;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState transformation Lorg/joml/Matrix4fc;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState tintLayers Lit/unimi/dsi/fastutil/ints/IntList;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState renderType Lnet/minecraft/client/renderer/rendertype/RenderType;
+accessible field net/minecraft/client/renderer/block/BlockModelRenderState modelParts Ljava/util/List;
+accessible method net/minecraft/client/gui/screens/recipebook/GhostSlots setInput (Lnet/minecraft/world/inventory/Slot;Lnet/minecraft/util/context/ContextMap;Lnet/minecraft/world/item/crafting/display/SlotDisplay;)V
+accessible method net/minecraft/client/gui/screens/recipebook/GhostSlots setResult (Lnet/minecraft/world/inventory/Slot;Lnet/minecraft/util/context/ContextMap;Lnet/minecraft/world/item/crafting/display/SlotDisplay;)V
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeCollection selected Ljava/util/Set;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeCollection craftable Ljava/util/Set;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeButton MORE_RECIPES_TOOLTIP Lnet/minecraft/network/chat/Component;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeButton collection Lnet/minecraft/client/gui/screens/recipebook/RecipeCollection;
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeButton animationTime F
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeButton allRecipesHaveSameResultDisplay Z
+accessible field net/minecraft/client/gui/components/EditBox highlightPos I
+accessible field net/minecraft/client/gui/components/EditBox maxLength I
+accessible field net/minecraft/client/gui/components/EditBox canLoseFocus Z
+accessible field net/minecraft/client/gui/Hud overlayMessageTime I
+accessible field net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer modelSet Lnet/minecraft/client/renderer/entity/ArmorModelSet;
+accessible field net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer babyModelSet Lnet/minecraft/client/renderer/entity/ArmorModelSet;
+accessible field net/minecraft/client/gui/GuiGraphicsExtractor guiSprites Lnet/minecraft/client/renderer/texture/TextureAtlas;
+accessible class net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent$OverlayRecipeButton
+accessible class net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent$OverlayCraftingRecipeButton
+accessible class net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent$OverlaySmeltingRecipeButton
+
+# Client: vanilla keeps screen registration private
+accessible class net/minecraft/client/gui/screens/MenuScreens$ScreenConstructor
+accessible method net/minecraft/client/gui/screens/MenuScreens register (Lnet/minecraft/world/inventory/MenuType;Lnet/minecraft/client/gui/screens/MenuScreens$ScreenConstructor;)V
+
+# Client: container screen / screen / gui graphics internals that Mekanism overrides or calls
+extendable method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen getHoveredSlot (DD)Lnet/minecraft/world/inventory/Slot;
+extendable method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen isHovering (Lnet/minecraft/world/inventory/Slot;DD)Z
+extendable method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen extractSlotHighlightBack (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
+extendable method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen extractSlotHighlightFront (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
+extendable method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen slotClicked (Lnet/minecraft/world/inventory/Slot;ILnet/minecraft/client/input/MouseButtonEvent;Lnet/minecraft/world/inventory/ContainerInput;)V
+accessible method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen recalculateQuickCraftRemaining ()V
+accessible method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen checkHotbarMouseClicked (Lnet/minecraft/client/input/MouseButtonEvent;)V
+accessible field net/minecraft/client/gui/screens/Screen renderables Ljava/util/List;
+accessible method net/minecraft/client/gui/GuiGraphicsExtractor itemCount (Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;IILjava/lang/String;)V
+accessible method net/minecraft/client/gui/GuiGraphicsExtractor blitTiledSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
+accessible field net/minecraft/client/gui/GuiGraphicsExtractor scissorStack Lnet/minecraft/client/gui/GuiGraphicsExtractor$ScissorStack;
+accessible field net/minecraft/client/gui/GuiGraphicsExtractor guiRenderState Lnet/minecraft/client/renderer/state/gui/GuiRenderState;
+accessible class net/minecraft/client/gui/GuiGraphicsExtractor$ScissorStack
+
+# Client: members Mekanism reads/extends (batch 4)
+accessible field net/minecraft/client/gui/components/SubtitleOverlay audibleSubtitles Ljava/util/List;
+accessible field net/minecraft/client/sounds/SoundEngine instanceToChannel Ljava/util/Map;
+accessible field net/minecraft/client/sounds/SoundEngine listeners Ljava/util/List;
+accessible field net/minecraft/client/renderer/entity/LivingEntityRenderer layers Ljava/util/List;
+accessible method net/minecraft/client/renderer/entity/LivingEntityRenderer addLayer (Lnet/minecraft/client/renderer/entity/layers/RenderLayer;)Z
+accessible field net/minecraft/client/renderer/entity/EntityRenderDispatcher itemModelResolver Lnet/minecraft/client/renderer/item/ItemModelResolver;
+accessible field net/minecraft/client/gui/components/AbstractWidget tooltip Lnet/minecraft/client/gui/components/WidgetTooltipHolder;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen TEXT_FIELD_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen TEXT_FIELD_DISABLED_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen ERROR_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen ANVIL_LOCATION Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen TOO_EXPENSIVE_TEXT Lnet/minecraft/network/chat/Component;
+accessible field net/minecraft/world/level/block/LiquidBlock fluid Lnet/minecraft/world/level/material/FlowingFluid;
+accessible method net/minecraft/client/particle/FlameParticle <init> (Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/client/renderer/texture/TextureAtlasSprite;)V
+accessible method net/minecraft/client/particle/BubbleParticle <init> (Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/client/renderer/texture/TextureAtlasSprite;)V
+accessible field net/minecraft/client/gui/Hud subtitleOverlay Lnet/minecraft/client/gui/components/SubtitleOverlay;
+accessible field net/minecraft/client/sounds/SoundManager soundEngine Lnet/minecraft/client/sounds/SoundEngine;
+accessible class net/minecraft/client/gui/components/SubtitleOverlay$Subtitle
+accessible field net/minecraft/client/renderer/entity/EntityRenderDispatcher blockModelResolver Lnet/minecraft/client/renderer/block/BlockModelResolver;
+accessible field net/minecraft/client/resources/model/ModelBakery resolvedModels Ljava/util/Map;

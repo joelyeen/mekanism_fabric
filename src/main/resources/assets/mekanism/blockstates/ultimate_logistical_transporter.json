@@ -1,0 +1,526 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "OR": [
+          {
+            "down": "none",
+            "east": "normal|push|pull",
+            "west": "none"
+          },
+          {
+            "down": "none",
+            "east": "none",
+            "west": "normal|push|pull"
+          },
+          {
+            "down": "none",
+            "east": "normal|push|pull",
+            "north": "normal|push|pull"
+          },
+          {
+            "down": "none",
+            "east": "none",
+            "north": "none"
+          },
+          {
+            "down": "none",
+            "east": "normal|push|pull",
+            "south": "normal|push|pull"
+          },
+          {
+            "down": "none",
+            "east": "none",
+            "south": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_down"
+      }
+    },
+    {
+      "when": {
+        "down": "none",
+        "west": "normal|push|pull",
+        "east": "normal|push|pull",
+        "north": "none",
+        "south": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_down_x"
+      }
+    },
+    {
+      "when": {
+        "down": "none",
+        "north": "normal|push|pull",
+        "south": "normal|push|pull",
+        "west": "none",
+        "east": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_down_z"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "up": "none",
+            "east": "normal|push|pull",
+            "west": "none"
+          },
+          {
+            "up": "none",
+            "east": "none",
+            "west": "normal|push|pull"
+          },
+          {
+            "up": "none",
+            "east": "normal|push|pull",
+            "north": "normal|push|pull"
+          },
+          {
+            "up": "none",
+            "east": "none",
+            "north": "none"
+          },
+          {
+            "up": "none",
+            "east": "normal|push|pull",
+            "south": "normal|push|pull"
+          },
+          {
+            "up": "none",
+            "east": "none",
+            "south": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_up"
+      }
+    },
+    {
+      "when": {
+        "up": "none",
+        "west": "normal|push|pull",
+        "east": "normal|push|pull",
+        "north": "none",
+        "south": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_up_x"
+      }
+    },
+    {
+      "when": {
+        "up": "none",
+        "north": "normal|push|pull",
+        "south": "normal|push|pull",
+        "west": "none",
+        "east": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_up_z"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "none",
+            "east": "normal|push|pull",
+            "west": "none"
+          },
+          {
+            "north": "none",
+            "east": "none",
+            "west": "normal|push|pull"
+          },
+          {
+            "north": "none",
+            "east": "normal|push|pull",
+            "up": "normal|push|pull"
+          },
+          {
+            "north": "none",
+            "east": "none",
+            "up": "none"
+          },
+          {
+            "north": "none",
+            "down": "normal|push|pull",
+            "west": "normal|push|pull"
+          },
+          {
+            "north": "none",
+            "down": "none",
+            "west": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_north"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "west": "normal|push|pull",
+        "east": "normal|push|pull",
+        "down": "none",
+        "up": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_north_x"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "down": "normal|push|pull",
+        "up": "normal|push|pull",
+        "west": "none",
+        "east": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_north_y"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "none",
+            "east": "normal|push|pull",
+            "west": "none"
+          },
+          {
+            "south": "none",
+            "east": "none",
+            "west": "normal|push|pull"
+          },
+          {
+            "south": "none",
+            "east": "normal|push|pull",
+            "up": "normal|push|pull"
+          },
+          {
+            "south": "none",
+            "east": "none",
+            "up": "none"
+          },
+          {
+            "south": "none",
+            "down": "normal|push|pull",
+            "west": "normal|push|pull"
+          },
+          {
+            "south": "none",
+            "down": "none",
+            "west": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_south"
+      }
+    },
+    {
+      "when": {
+        "south": "none",
+        "west": "normal|push|pull",
+        "east": "normal|push|pull",
+        "down": "none",
+        "up": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_south_x"
+      }
+    },
+    {
+      "when": {
+        "south": "none",
+        "down": "normal|push|pull",
+        "up": "normal|push|pull",
+        "west": "none",
+        "east": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_south_y"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "none",
+            "down": "normal|push|pull",
+            "up": "none"
+          },
+          {
+            "west": "none",
+            "down": "none",
+            "up": "normal|push|pull"
+          },
+          {
+            "west": "none",
+            "down": "normal|push|pull",
+            "north": "normal|push|pull"
+          },
+          {
+            "west": "none",
+            "down": "none",
+            "north": "none"
+          },
+          {
+            "west": "none",
+            "down": "normal|push|pull",
+            "south": "normal|push|pull"
+          },
+          {
+            "west": "none",
+            "down": "none",
+            "south": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_west"
+      }
+    },
+    {
+      "when": {
+        "west": "none",
+        "down": "normal|push|pull",
+        "up": "normal|push|pull",
+        "north": "none",
+        "south": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_west_y"
+      }
+    },
+    {
+      "when": {
+        "west": "none",
+        "north": "normal|push|pull",
+        "south": "normal|push|pull",
+        "down": "none",
+        "up": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_west_z"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "none",
+            "down": "normal|push|pull",
+            "up": "none"
+          },
+          {
+            "east": "none",
+            "down": "none",
+            "up": "normal|push|pull"
+          },
+          {
+            "east": "none",
+            "down": "normal|push|pull",
+            "north": "normal|push|pull"
+          },
+          {
+            "east": "none",
+            "down": "none",
+            "north": "none"
+          },
+          {
+            "east": "none",
+            "down": "normal|push|pull",
+            "south": "normal|push|pull"
+          },
+          {
+            "east": "none",
+            "down": "none",
+            "south": "none"
+          }
+        ]
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/cap_east"
+      }
+    },
+    {
+      "when": {
+        "east": "none",
+        "down": "normal|push|pull",
+        "up": "normal|push|pull",
+        "north": "none",
+        "south": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_east_y"
+      }
+    },
+    {
+      "when": {
+        "east": "none",
+        "north": "normal|push|pull",
+        "south": "normal|push|pull",
+        "down": "none",
+        "up": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/side_east_z"
+      }
+    },
+    {
+      "when": {
+        "down": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_down"
+      }
+    },
+    {
+      "when": {
+        "up": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_up"
+      }
+    },
+    {
+      "when": {
+        "north": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_north"
+      }
+    },
+    {
+      "when": {
+        "south": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_south"
+      }
+    },
+    {
+      "when": {
+        "west": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_west"
+      }
+    },
+    {
+      "when": {
+        "east": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/normal_east"
+      }
+    },
+    {
+      "when": {
+        "down": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_down"
+      }
+    },
+    {
+      "when": {
+        "up": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_up"
+      }
+    },
+    {
+      "when": {
+        "north": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_north"
+      }
+    },
+    {
+      "when": {
+        "south": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_south"
+      }
+    },
+    {
+      "when": {
+        "west": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_west"
+      }
+    },
+    {
+      "when": {
+        "east": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/pull_east"
+      }
+    },
+    {
+      "when": {
+        "down": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_down"
+      }
+    },
+    {
+      "when": {
+        "up": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_up"
+      }
+    },
+    {
+      "when": {
+        "north": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_north"
+      }
+    },
+    {
+      "when": {
+        "south": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_south"
+      }
+    },
+    {
+      "when": {
+        "west": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_west"
+      }
+    },
+    {
+      "when": {
+        "east": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/ultimate_logistical_transporter/push_east"
+      }
+    }
+  ]
+}

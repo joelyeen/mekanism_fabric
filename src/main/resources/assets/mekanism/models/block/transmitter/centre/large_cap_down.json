@@ -1,0 +1,30 @@
+{
+  "textures": {
+    "particle": "#center_down"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        12
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#center_down"
+        }
+      }
+    }
+  ]
+}

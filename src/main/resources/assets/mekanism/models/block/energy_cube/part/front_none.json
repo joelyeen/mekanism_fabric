@@ -1,0 +1,133 @@
+{
+  "textures": {
+    "1": "mekanism:block/models/energy_cube",
+    "2": "mekanism:block/models/ports",
+    "3": "mekanism:block/models/ports_led",
+    "4": "mekanism:block/models/leds",
+    "particle": "mekanism:block/energy_cube_particle"
+  },
+  "elements": [
+    {
+      "name": "ledFront1",
+      "from": [
+        3,
+        7.5,
+        0.1
+      ],
+      "to": [
+        3.5,
+        8.5,
+        1
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            1
+          ],
+          "texture": "#4"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            2.9,
+            1
+          ],
+          "texture": "#4"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            1
+          ],
+          "texture": "#4"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            0.9
+          ],
+          "texture": "#4"
+        },
+        "down": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            0.9
+          ],
+          "texture": "#4"
+        }
+      }
+    },
+    {
+      "name": "ledFront2",
+      "from": [
+        12.5,
+        7.5,
+        0.1
+      ],
+      "to": [
+        13,
+        8.5,
+        1
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            1
+          ],
+          "texture": "#4"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            1
+          ],
+          "texture": "#4"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            2.9,
+            1
+          ],
+          "texture": "#4"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            0.9
+          ],
+          "texture": "#4"
+        },
+        "down": {
+          "uv": [
+            2,
+            0,
+            2.5,
+            0.9
+          ],
+          "texture": "#4"
+        }
+      }
+    }
+  ]
+}

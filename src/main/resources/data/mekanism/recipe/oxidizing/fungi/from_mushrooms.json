@@ -1,0 +1,32 @@
+{
+  "type": "mekanism:oxidizing",
+  "experience": 0.1,
+  "group": "mekanism:fungi",
+  "input": {
+    "count": 1,
+    "ingredient": {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        {
+          "fabric:type": "fabric:any",
+          "ingredients": [
+            "#c:mushrooms"
+          ]
+        },
+        {
+          "fabric:type": "fabric:any",
+          "ingredients": [
+            [
+              "minecraft:crimson_fungus",
+              "minecraft:warped_fungus"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "output": {
+    "amount": 10,
+    "id": "mekanism:fungi"
+  }
+}

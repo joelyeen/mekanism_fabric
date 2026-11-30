@@ -1,0 +1,459 @@
+#!/usr/bin/env bash
+# Dumps the public signatures of Minecraft/Fabric classes the compat layer must match, using javap on the jars Gradle
+# has already downloaded. Run from the project root after a successful build, then send me api-dump.txt.
+#   ./tools/dump-api.sh            (Linux/macOS/Git Bash)
+set -euo pipefail
+CLASSES=(
+  net.minecraft.client.renderer.feature.FeatureRenderDispatcher
+  net.minecraft.client.renderer.SubmitNodeStorage
+  net.minecraft.client.renderer.OrderedSubmitNodeCollector
+  net.minecraft.client.particle.ParticleEngine
+  net.minecraft.client.particle.ParticleGroup
+  net.minecraft.client.gui.render.GuiRenderer
+  net.minecraft.client.gui.GuiGraphicsExtractor
+  net.minecraft.client.renderer.LevelRenderer
+  net.minecraft.client.renderer.entity.EntityRenderDispatcher
+  net.minecraft.client.model.geom.ModelPart
+  net.minecraft.client.renderer.block.FluidStateModelSet
+  net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry
+  net.minecraft.client.resources.model.ModelBaker
+  net.minecraft.client.resources.model.ModelBaker\$Interner
+  net.minecraft.client.resources.model.ModelBakery\$BakingResult
+  net.minecraft.client.resources.model.ModelBakery\$ModelBakerImpl
+  net.minecraft.client.resources.model.ModelDebugName
+  net.minecraft.client.resources.model.ModelManager\$ResolvedModels
+  net.minecraft.client.resources.model.UnbakedModel\$GuiLight
+  net.minecraft.client.resources.model.BlockModelRotation
+  net.minecraft.client.resources.model.sprite.MaterialBaker
+  net.minecraft.client.resources.model.sprite.Material
+  net.minecraft.client.resources.model.sprite.Material\$Baked
+  net.minecraft.client.resources.model.sprite.SpriteGetter
+  net.minecraft.client.resources.model.sprite.SpriteId
+  net.minecraft.client.resources.model.sprite.TextureSlots
+  net.minecraft.client.resources.model.sprite.TextureSlots\$Data
+  net.minecraft.client.resources.model.geometry.UnbakedGeometry
+  net.minecraft.client.resources.model.geometry.QuadCollection
+  net.minecraft.client.resources.model.geometry.QuadCollection\$Builder
+  net.minecraft.client.resources.model.cuboid.CuboidModel
+  net.minecraft.client.resources.model.cuboid.CuboidModelElement
+  net.minecraft.client.resources.model.cuboid.UnbakedCuboidGeometry
+  net.minecraft.client.resources.model.cuboid.ItemTransforms
+  net.minecraft.client.renderer.block.dispatch.ModelState
+  net.minecraft.client.renderer.block.dispatch.BlockStateModelPart
+  net.minecraft.client.renderer.block.dispatch.BlockStateModel\$Unbaked
+  net.minecraft.client.renderer.block.dispatch.BlockStateModel\$UnbakedRoot
+  net.minecraft.client.renderer.block.dispatch.SimpleModelWrapper
+  net.minecraft.client.renderer.block.dispatch.BlockStateModelSet
+  net.minecraft.client.renderer.block.BlockAndTintGetter
+  net.minecraft.client.renderer.item.ItemModel
+  net.minecraft.client.renderer.item.ItemModel\$Unbaked
+  net.minecraft.client.renderer.item.ItemModel\$BakingContext
+  net.minecraft.client.renderer.item.ClientItem
+  net.minecraft.client.renderer.item.ItemStackRenderState
+  net.minecraft.client.renderer.item.CuboidItemModelWrapper
+  net.minecraft.client.renderer.SubmitNodeCollector
+  net.minecraft.client.renderer.blockentity.ChestRenderer
+  net.minecraft.client.renderer.blockentity.state.ChestRenderState
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelModifier\$AfterBake
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelModifier\$AfterBake\$Context
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelModifier\$OnLoad
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelModifier\$OnLoad\$Context
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelResolver
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelResolver\$Context
+  net.fabricmc.fabric.api.client.model.loading.v1.BlockStateResolver
+  net.fabricmc.fabric.api.client.model.loading.v1.BlockStateResolver\$Context
+  net.fabricmc.fabric.api.client.model.loading.v1.CustomUnbakedBlockStateModel
+  net.fabricmc.fabric.api.client.model.loading.v1.ExtraModelKey
+  net.fabricmc.fabric.api.client.model.loading.v1.FabricBakedModelManager
+  net.fabricmc.fabric.api.client.model.loading.v1.wrapper.WrapperBlockStateModel
+  net.fabricmc.fabric.api.renderer.v1.Renderer
+  net.fabricmc.fabric.api.renderer.v1.model.ModelHelper
+  net.fabricmc.fabric.api.renderer.v1.model.SpriteFinder
+  net.fabricmc.fabric.api.renderer.v1.mesh.QuadEmitter
+  net.fabricmc.fabric.api.renderer.v1.mesh.MutableQuadView
+  net.fabricmc.fabric.api.renderer.v1.mesh.QuadView
+  net.minecraft.client.renderer.state.gui.GuiRenderState
+  net.minecraft.client.gui.GuiGraphicsExtractor\$ScissorStack
+  net.minecraft.client.gui.render.state.GuiElementRenderState
+  net.minecraft.client.gui.render.state.ScreenRectangle
+  net.minecraft.client.renderer.texture.TextureAtlasSprite
+  net.minecraft.client.renderer.texture.SpriteContents
+  net.minecraft.client.renderer.state.level.BlockOutlineRenderState
+  net.minecraft.client.gui.components.SubtitleOverlay
+  net.minecraft.client.gui.components.SubtitleOverlay\$Subtitle
+  net.minecraft.client.particle.Particle
+  net.minecraft.client.particle.SingleQuadParticle
+  net.minecraft.client.particle.TerrainParticle
+  net.minecraft.client.particle.BreakingItemParticle
+  net.minecraft.client.renderer.entity.state.EntityRenderState
+  net.minecraft.client.renderer.entity.state.AvatarRenderState
+  net.minecraft.client.renderer.entity.state.LivingEntityRenderState
+  net.minecraft.client.renderer.entity.LivingEntityRenderer
+  net.minecraft.client.renderer.entity.EntityRenderer
+  net.minecraft.client.renderer.entity.EntityRenderDispatcher
+  net.minecraft.client.gui.screens.inventory.AnvilScreen
+  net.minecraft.client.renderer.block.model.BakedQuad
+  net.minecraft.client.renderer.rendertype.RenderTypes
+  net.minecraft.client.renderer.oit.OitPipelineSet
+  net.minecraft.world.level.biome.Biome
+  net.minecraft.world.level.block.Block
+  net.minecraft.world.level.block.state.BlockBehaviour
+  net.minecraft.tags.ItemTags
+  net.minecraft.tags.BlockTags
+  net.minecraft.tags.FluidTags
+  net.minecraft.world.item.crafting.RecipeManager
+  net.minecraft.world.item.crafting.RecipeMap
+  net.minecraft.world.item.crafting.RecipeAccess
+  net.minecraft.core.HolderLookup\$Provider
+  net.minecraft.core.HolderGetter
+  net.minecraft.core.RegistryAccess
+  net.minecraft.world.level.storage.ValueInput
+  net.minecraft.world.level.storage.ValueOutput
+  net.minecraft.world.level.storage.loot.parameters.LootContextParams
+  net.minecraft.world.inventory.Slot
+  net.minecraft.world.level.Explosion
+  net.minecraft.world.level.ServerExplosion
+  net.minecraft.server.players.PlayerList
+  net.minecraft.data.recipes.RecipeOutput
+  net.minecraft.advancements.Advancement\$Builder
+  net.minecraft.world.item.component.BlocksAttacks
+  net.minecraft.world.level.levelgen.feature.Feature
+  net.minecraft.world.level.biome.BiomeSpecialEffects
+  net.minecraft.world.entity.projectile.Projectile
+  net.minecraft.world.level.block.entity.BlockEntity
+  net.minecraft.world.level.LevelReader
+  net.minecraft.core.registries.BuiltInRegistries
+  net.minecraft.core.RegistrySetBuilder
+  net.minecraft.world.level.material.FluidState
+  net.minecraft.world.entity.ai.attributes.AttributeMap
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerWorldEvents
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerLevelEvents
+  net.fabricmc.fabric.api.recipe.v1.ingredient.CustomIngredientSerializer
+  net.fabricmc.fabric.api.recipe.v1.ingredient.DefaultCustomIngredients
+  net.minecraft.world.item.component.ItemAttributeModifiers
+  net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents
+  net.fabricmc.fabric.api.item.v1.ModifyItemAttributeModifiersCallback
+  net.minecraft.world.level.material.FlowingFluid
+  net.minecraft.world.level.material.WaterFluid
+  net.minecraft.world.level.block.LiquidBlock
+  net.minecraft.world.item.BucketItem
+  net.fabricmc.fabric.api.recipe.v1.ingredient.CustomIngredient
+  net.fabricmc.fabric.api.recipe.v1.ingredient.FabricIngredient
+  net.minecraft.world.item.crafting.display.SlotDisplay
+  net.minecraft.core.component.DataComponentExactPredicate
+  net.minecraft.world.item.enchantment.EnchantmentHelper
+  net.minecraft.client.renderer.entity.state.HumanoidRenderState
+  net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback
+  net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry
+  net.fabricmc.fabric.api.event.lifecycle.v1.CommonLifecycleEvents
+  net.fabricmc.fabric.api.resource.v1.ResourceLoader
+  net.fabricmc.fabric.api.resource.v1.ResourceLoader\$ReloadFilter
+  net.fabricmc.fabric.api.entity.FakePlayer
+  net.fabricmc.fabric.api.event.player.UseBlockCallback
+  net.fabricmc.fabric.api.event.player.UseItemCallback
+  net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents
+  net.minecraft.world.entity.SpawnPlacements
+  net.minecraft.server.permissions.PermissionCheck
+  net.fabricmc.fabric.api.event.registry.DynamicRegistries
+  net.fabricmc.fabric.api.event.registry.FabricRegistryBuilder
+  net.fabricmc.fabric.api.attachment.v1.AttachmentRegistry
+  net.fabricmc.fabric.api.attachment.v1.AttachmentRegistry\$Builder
+  net.fabricmc.fabric.api.attachment.v1.AttachmentTarget
+  net.fabricmc.fabric.api.attachment.v1.AttachmentType
+  net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents
+  net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries
+  net.minecraft.world.item.CreativeModeTab\$Output
+  net.minecraft.world.item.CreativeModeTab\$ItemDisplayParameters
+  net.minecraft.core.MappedRegistry
+  net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents\$ModifyEntriesAll
+  net.minecraft.core.TypedInstance
+  net.minecraft.world.item.ItemStackTemplate
+  net.minecraft.world.item.ItemStack
+  net.minecraft.core.component.DataComponentGetter
+  net.minecraft.core.component.DataComponentHolder
+  net.minecraft.core.component.DataComponentPatch
+  net.minecraft.core.component.DataComponentMap
+  net.minecraft.world.level.material.Fluid
+  net.minecraft.world.level.material.Fluids
+  net.minecraft.world.entity.player.Inventory
+  net.minecraft.world.entity.player.Player
+  net.minecraft.world.entity.LivingEntity
+  net.minecraft.world.entity.EquipmentSlot
+  net.minecraft.world.entity.item.ItemEntity
+  net.minecraft.world.Containers
+  net.minecraft.world.inventory.AbstractContainerMenu
+  net.minecraft.network.RegistryFriendlyByteBuf
+  net.minecraft.server.level.ServerPlayer
+  net.minecraft.server.network.ServerGamePacketListenerImpl
+  net.minecraft.client.multiplayer.ClientPacketListener
+  net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry
+  net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking
+  net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking\$Context
+  net.fabricmc.fabric.api.networking.v1.PlayerLookup
+  net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking
+  net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking\$Context
+  net.fabricmc.fabric.api.client.networking.v1.ClientConfigurationNetworking
+  net.fabricmc.fabric.api.client.networking.v1.ClientConfigurationNetworking\$Context
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents
+  net.minecraft.core.Holder
+  net.minecraft.core.Holder\$Reference
+  net.minecraft.core.Registry
+  net.minecraft.core.component.DataComponentType
+  net.minecraft.core.component.DataComponentMap\$Builder
+  net.minecraft.core.component.DataComponentPatch\$Builder
+  net.minecraft.world.item.Item
+  net.minecraft.world.item.Item\$Properties
+  net.minecraft.world.item.Item\$TooltipContext
+  net.minecraft.world.item.TooltipFlag
+  net.minecraft.world.item.CreativeModeTab
+  net.minecraft.world.item.CreativeModeTab\$Builder
+  net.minecraft.world.item.crafting.Ingredient
+  net.minecraft.core.HolderSet
+  net.minecraft.world.level.block.state.BlockBehaviour\$BlockStateBase
+  net.minecraft.world.item.DispensibleContainerItem
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerChunkEvents
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerChunkEvents\$Load
+  net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents
+  net.fabricmc.fabric.api.networking.v1.EntityTrackingEvents
+  net.minecraft.world.InteractionResult
+  net.minecraft.server.level.ServerLevel
+  net.minecraft.server.level.ServerPlayerGameMode
+  net.minecraft.world.level.entity.PersistentEntitySectionManager
+  net.minecraft.world.level.Level
+  net.minecraft.world.entity.Entity
+  net.minecraft.client.multiplayer.ClientLevel
+  net.minecraft.client.multiplayer.MultiPlayerGameMode
+  net.minecraft.world.damagesource.CombatRules
+  net.minecraft.client.gui.GuiGraphicsExtractor
+  net.minecraft.client.gui.Hud
+  net.minecraft.client.gui.screens.Screen
+  net.minecraft.client.gui.screens.MenuScreens
+  'net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent\$OverlayRecipeButton'
+  'net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent\$OverlayCraftingRecipeButton'
+  'net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent\$OverlaySmeltingRecipeButton'
+  net.minecraft.client.gui.screens.recipebook.CraftingRecipeBookComponent
+  net.minecraft.client.gui.screens.recipebook.RecipeBookComponent\$TabInfo
+  net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+  net.minecraft.client.gui.components.AbstractWidget
+  net.minecraft.client.gui.components.EditBox
+  net.minecraft.client.gui.components.events.ContainerEventHandler
+  net.minecraft.client.KeyMapping
+  'net.minecraft.client.KeyMapping\$Category'
+  net.minecraft.client.Minecraft
+  net.minecraft.client.color.block.BlockColors
+  net.minecraft.client.color.block.BlockTintSource
+  net.minecraft.client.color.item.ItemColors
+  net.minecraft.client.color.item.ItemTintSource
+  net.minecraft.client.particle.ParticleEngine
+  net.minecraft.client.particle.ParticleProvider
+  net.minecraft.client.renderer.entity.EntityRenderers
+  net.minecraft.client.renderer.entity.layers.RenderLayer
+  net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer
+  net.minecraft.client.renderer.blockentity.BlockEntityRenderer
+  net.minecraft.client.renderer.blockentity.BlockEntityRenderers
+  net.minecraft.client.renderer.block.BlockModelRenderState
+  net.minecraft.client.renderer.block.model.BlockStateModel
+  net.minecraft.client.renderer.block.model.BlockStateModelPart
+  net.minecraft.client.renderer.block.model.TextureSlots
+  net.minecraft.client.resources.model.ModelManager
+  net.minecraft.client.resources.model.ModelBakery
+  net.minecraft.client.resources.model.ResolvedModel
+  net.minecraft.client.resources.model.UnbakedModel
+  net.minecraft.client.resources.model.MaterialBaker
+  net.minecraft.client.resources.sounds.SoundInstance
+  net.minecraft.client.sounds.SoundEngine
+  net.minecraft.client.sounds.SoundManager
+  net.minecraft.client.model.ArmorStandModel
+  net.minecraft.client.gui.screens.recipebook.GhostSlots
+  net.minecraft.client.gui.screens.recipebook.RecipeButton
+  net.minecraft.client.gui.components.toasts.ToastManager
+  net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
+  net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents
+  net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents
+  net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper
+  net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry
+  net.fabricmc.fabric.api.client.rendering.v1.ColorProviderRegistry
+  net.fabricmc.fabric.api.client.particle.v1.ParticleProviderRegistry
+  net.fabricmc.fabric.api.client.rendering.v1.BlockRenderLayerMap
+  net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry
+  net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelLoadingPlugin
+  net.fabricmc.fabric.api.client.screen.v1.ScreenEvents
+  net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback
+  net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback
+  net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents
+  net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement
+  net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements
+  net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry
+  net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents\$EndTick
+  net.fabricmc.fabric.api.client.model.loading.v1.ModelLoadingPlugin\$Context
+  net.fabricmc.fabric.api.client.rendering.v1.SpecialGuiElementRegistry
+  com.mojang.blaze3d.platform.InputConstants
+  'com.mojang.blaze3d.platform.InputConstants\$Key'
+  'com.mojang.blaze3d.platform.InputConstants\$Type'
+  'net.minecraft.client.gui.screens.MenuScreens\$ScreenConstructor'
+  net.minecraft.client.renderer.special.SpecialModelRenderers
+  net.minecraft.client.renderer.item.ItemModels
+  net.minecraft.client.color.item.ItemTintSources
+  net.minecraft.client.renderer.block.dispatch.BlockStateModel
+  net.minecraft.client.renderer.block.BlockModelResolver
+  net.minecraft.client.renderer.item.ItemModelResolver
+  net.minecraft.client.renderer.block.FluidModel
+  net.minecraft.client.renderer.fluid.FluidModel
+  net.minecraft.client.renderer.entity.player.AvatarRenderer
+  net.minecraft.client.renderer.entity.EntityRendererProvider
+  'net.minecraft.client.renderer.entity.EntityRendererProvider\$Context'
+  net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider
+  net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent
+)
+OUT=api-dump.txt
+: > "$OUT"
+# Loom keeps the remapped/merged Minecraft jar under the Gradle user home; accept any minecraft jar that contains the class
+mapfile -t JARS < <(find "${GRADLE_USER_HOME:-$HOME/.gradle}" -name '*.jar' \( -path '*minecraft*' -o -path '*loom-cache*' -o -path '*fabric-api*' -o -path '*fabric-networking*' -o -path '*fabric-lifecycle*' \) -size +20k 2>/dev/null)
+echo "Searching ${#JARS[@]} candidate jars" >&2
+for cls in "${CLASSES[@]}"; do
+  path="${cls//./\/}.class"
+  for jar in "${JARS[@]}"; do
+    if unzip -l "$jar" "$path" >/dev/null 2>&1; then
+      echo "=== $cls  ($jar)" >> "$OUT"
+      javap -cp "$jar" -protected "$cls" >> "$OUT" 2>&1 || true
+      echo >> "$OUT"
+      break
+    fi
+  done
+done
+# Classes where Mekanism touches private members; dumped with javap -p so the access widener can be written
+PRIVATE=(
+  net.minecraft.client.renderer.block.FluidStateModelSet
+  net.minecraft.client.renderer.block.FluidModel\$Unbaked
+  net.minecraft.client.color.block.FluidTintSources
+  net.minecraft.client.renderer.item.properties.select.SelectItemModelProperties
+  net.minecraft.client.renderer.item.properties.conditional.ConditionalItemModelProperties
+  net.minecraft.client.renderer.item.properties.numeric.RangeSelectItemModelProperties
+  net.minecraft.util.ExtraCodecs\$LateBoundIdMapper
+  net.minecraft.client.renderer.item.ItemModels
+  net.minecraft.client.renderer.special.SpecialModelRenderers
+  net.minecraft.client.color.item.ItemTintSources
+  net.minecraft.client.renderer.block.dispatch.BlockStateModel\$Unbaked
+  net.minecraft.client.renderer.block.dispatch.BlockStateModelDispatcher
+  net.minecraft.client.renderer.block.dispatch.BlockStateDefinition
+  net.minecraft.client.renderer.block.dispatch.BlockStateDefinitions
+  net.minecraft.client.renderer.block.dispatch.VariantSelector
+  net.minecraft.client.renderer.block.dispatch.multipart.MultiPartModel
+  net.minecraft.world.level.entity.PersistentEntitySectionManager
+  net.minecraft.world.level.levelgen.placement.FeaturePlacer
+  net.minecraft.server.level.ChunkMap
+  net.minecraft.world.level.chunk.ChunkGenerator
+  net.minecraft.world.item.crafting.ShapedRecipe
+  net.minecraft.world.item.crafting.SmeltingRecipe
+  net.minecraft.world.item.crafting.AbstractCookingRecipe
+  net.minecraft.world.entity.LivingEntity
+  net.minecraft.world.entity.LightningBolt
+  net.minecraft.world.level.block.entity.trialspawner.TrialSpawnerStateData
+  net.minecraft.world.level.ServerExplosion
+  net.minecraft.world.level.Explosion
+  net.minecraft.world.phys.Vec3
+  net.minecraft.world.level.levelgen.feature.AbstractOreFeature
+  net.minecraft.world.level.block.entity.ChestBlockEntity
+  net.minecraft.world.item.crafting.RecipeManager
+  net.minecraft.world.level.saveddata.SavedDataType
+  net.minecraft.resources.Identifier
+  net.minecraft.world.inventory.Slot
+  net.minecraft.world.item.crafting.Ingredient
+  net.minecraft.core.HolderSet
+  net.minecraft.world.item.crafting.ShapedRecipePattern
+  net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration
+  net.minecraft.world.level.biome.Biome
+  net.minecraft.world.level.levelgen.feature.FeaturePlacer
+  net.minecraft.world.effect.MobEffectInstance
+  net.minecraft.core.particles.SimpleParticleType
+  net.minecraft.world.level.levelgen.feature.OreFeature
+  net.minecraft.client.gui.screens.recipebook.RecipeBookComponent
+  net.minecraft.client.gui.screens.MenuScreens
+  net.minecraft.client.renderer.fluid.FluidModel
+  net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent
+  net.minecraft.client.gui.screens.recipebook.RecipeBookPage
+  net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton
+  net.minecraft.world.item.crafting.SingleItemRecipe
+  net.minecraft.world.item.crafting.Recipe
+  'net.minecraft.world.item.crafting.Recipe$CommonInfo'
+  'net.minecraft.world.level.biome.Biome$ClimateSettings'
+  net.minecraft.core.component.BlockTransformer
+  'net.minecraft.core.component.BlockTransformer$BlockTransformData'
+  net.minecraft.world.item.component.BlockTransformers
+  net.minecraft.world.level.Level
+  net.minecraft.server.network.ConfigurationTask
+  'net.minecraft.server.network.ConfigurationTask$Type'
+  net.minecraft.server.network.ServerConfigurationPacketListenerImpl
+  net.minecraft.world.level.block.entity.BlockEntityType
+  net.minecraft.world.phys.AABB
+  net.minecraft.commands.CommandSourceStack
+  net.minecraft.world.entity.Entity
+  net.minecraft.world.entity.item.ItemEntity
+  net.minecraft.world.item.CreativeModeTab
+  net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity
+  net.minecraft.core.dispenser.ShearsDispenseItemBehavior
+  net.minecraft.world.level.material.MapColor
+  net.minecraft.world.item.DispensibleContainerItem
+  net.minecraft.world.entity.player.Player
+  net.minecraft.client.gui.GuiGraphicsExtractor
+  net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+  net.minecraft.client.renderer.block.BlockModelRenderState
+  net.minecraft.client.gui.screens.recipebook.RecipeButton
+  net.minecraft.client.gui.screens.recipebook.RecipeCollection
+  net.minecraft.client.gui.screens.recipebook.GhostSlots
+  net.minecraft.client.resources.model.MaterialBaker
+  net.minecraft.client.gui.screens.inventory.AnvilScreen
+  net.minecraft.client.gui.components.SubtitleOverlay
+  net.minecraft.client.sounds.SoundEngine
+  net.minecraft.client.sounds.SoundManager
+  net.minecraft.client.resources.model.ModelManager
+  net.minecraft.client.resources.model.ModelBakery
+  net.minecraft.client.gui.Hud
+  net.minecraft.client.gui.screens.Screen
+  net.minecraft.client.gui.components.EditBox
+  net.minecraft.client.gui.components.events.ContainerEventHandler
+  net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer
+  net.minecraft.client.model.ArmorStandModel
+  net.minecraft.client.renderer.entity.LivingEntityRenderer
+  net.minecraft.client.renderer.entity.EntityRenderDispatcher
+  net.minecraft.client.gui.components.AbstractWidget
+  net.minecraft.client.KeyMapping
+  net.minecraft.world.level.block.LiquidBlock
+)
+for cls in "${PRIVATE[@]}"; do
+  path="${cls//./\/}.class"
+  for jar in "${JARS[@]}"; do
+    if unzip -l "$jar" "$path" >/dev/null 2>&1; then
+      echo "=== PRIVATE $cls" >> "$OUT"
+      javap -cp "$jar" -p "$cls" >> "$OUT" 2>&1 || true
+      echo >> "$OUT"
+      break
+    fi
+  done
+done
+# Access transformers: put Mekanism's and NeoForge's accesstransformer.cfg into tools/at/ and every class they name is dumped with
+# javap -p (all members, including private ones), so the matching access-widener lines can be written exactly.
+AT_DIR="$(dirname "$0")/at"
+if compgen -G "$AT_DIR/*.cfg" > /dev/null; then
+  MC_JAR=$(find "${GRADLE_USER_HOME:-$HOME/.gradle}" -path '*fabric-loom*' -name 'minecraft-client.jar' 2>/dev/null | head -1)
+  mapfile -t AT_CLASSES < <(grep -hv '^\s*#' "$AT_DIR"/*.cfg | awk 'NF>=2 {print $2}' | sort -u)
+  echo "Dumping ${#AT_CLASSES[@]} access-transformer classes from $MC_JAR" >&2
+  for cls in "${AT_CLASSES[@]}"; do
+    cls="${cls//\//.}"
+    echo "=== AT $cls" >> "$OUT"
+    javap -cp "$MC_JAR" -p "$cls" >> "$OUT" 2>&1 || true
+    echo >> "$OUT"
+  done
+fi
+# Class listings of the Fabric rendering jars (names only), to find APIs that moved between versions
+for jar in "${JARS[@]}"; do
+  case "$jar" in
+    *fabric-rendering-v1*|*fabric-model-loading*|*fabric-rendering-fluids*)
+      echo "=== JARCLASSES $jar" >> "$OUT"
+      unzip -Z1 "$jar" | grep '\.class$' | grep -v '/mixin/\|/impl/' >> "$OUT" || true
+      echo >> "$OUT" ;;
+  esac
+done
+echo "Wrote $OUT ($(wc -l < "$OUT") lines)" >&2

@@ -1,0 +1,95 @@
+package io.github.joelyeen.mekanismfabric.compat.client.event;
+
+import io.github.joelyeen.mekanismfabric.compat.bus.Event;
+import net.minecraft.client.Camera;
+import net.minecraft.world.level.material.FogType;
+
+/** Fog events. Not posted yet. */
+public abstract class ViewportEvent extends Event {
+
+    private final Camera camera;
+
+    protected ViewportEvent(Camera camera) {
+        this.camera = camera;
+    }
+
+    public Camera getCamera() {
+        return camera;
+    }
+
+    public static class RenderFog extends ViewportEvent {
+
+        private final FogType type;
+        private float nearPlaneDistance;
+        private float farPlaneDistance;
+
+        public RenderFog(Camera camera, FogType type, float nearPlaneDistance, float farPlaneDistance) {
+            super(camera);
+            this.type = type;
+            this.nearPlaneDistance = nearPlaneDistance;
+            this.farPlaneDistance = farPlaneDistance;
+        }
+
+        public FogType getType() {
+            return type;
+        }
+
+        public float getNearPlaneDistance() {
+            return nearPlaneDistance;
+        }
+
+        public void setNearPlaneDistance(float distance) {
+            nearPlaneDistance = distance;
+        }
+
+        public float getFarPlaneDistance() {
+            return farPlaneDistance;
+        }
+
+        public void setFarPlaneDistance(float distance) {
+            farPlaneDistance = distance;
+        }
+
+        public void scaleFarPlaneDistance(float factor) {
+            farPlaneDistance *= factor;
+        }
+    }
+
+    public static class ComputeFogColor extends ViewportEvent {
+
+        private float red;
+        private float green;
+        private float blue;
+
+        public ComputeFogColor(Camera camera, float red, float green, float blue) {
+            super(camera);
+            this.red = red;
+            this.green = green;
+            this.blue = blue;
+        }
+
+        public float getRed() {
+            return red;
+        }
+
+        public void setRed(float red) {
+            this.red = red;
+        }
+
+        public float getGreen() {
+            return green;
+        }
+
+        public void setGreen(float green) {
+            this.green = green;
+        }
+
+        public float getBlue() {
+            return blue;
+        }
+
+        public void setBlue(float blue) {
+            this.blue = blue;
+        }
+    }
+}

@@ -1,0 +1,1943 @@
+{
+ "_note": "Import rewrites applied by tools/port.py. Only list classes that the compat layer actually implements, so the gap report stays honest. 'from' matches the exact class or any nested class of it.",
+ "rules": [
+  {
+   "from": "net.neoforged.neoforge.common.crafting.CompoundIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.CompoundIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.crafting.DifferenceIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.DifferenceIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.crafting.DataComponentIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.DataComponentIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.level.LevelEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LevelEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.BaseFlowingFluid",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.BaseFlowingFluid"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.AddServerReloadListenersEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.AddServerReloadListenersEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.crafting.SizedIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.SizedIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.FluidIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.FluidIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.SimpleFluidIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.SimpleFluidIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.CompoundFluidIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.CompoundFluidIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.DataComponentFluidIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.DataComponentFluidIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.SizedFluidIngredient",
+   "to": "io.github.joelyeen.mekanismfabric.compat.crafting.SizedFluidIngredient"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.FakePlayer",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.FakePlayer"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.RegisterCommandsEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.RegisterCommandsEvent"
+  },
+  {
+   "from": "net.neoforged.fml.common.Mod",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.Mod"
+  },
+  {
+   "from": "com.google.errorprone.annotations.CanIgnoreReturnValue",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.CanIgnoreReturnValue"
+  },
+  {
+   "from": "net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.FMLCommonSetupEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.TagsUpdatedEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.TagsUpdatedEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.RegisterSpawnPlacementsEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EntityAttributeCreationEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.DataMapType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.DataMapType"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.AdvancedDataMapType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.AdvancedDataMapType"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.DataMapValueMerger",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.DataMapValueMerger"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.DataMapValueRemover",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.DataMapValueRemover"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.RegisterDataMapTypesEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.datamaps.DataMapsUpdatedEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.PermissionAPI",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionAPI"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.events.PermissionGatherEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionGatherEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.nodes.PermissionDynamicContext",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionDynamicContext"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.nodes.PermissionDynamicContextKey",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionDynamicContextKey"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.nodes.PermissionNode",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionNode"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.nodes.PermissionType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionType"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.permission.nodes.PermissionTypes",
+   "to": "io.github.joelyeen.mekanismfabric.compat.permission.PermissionTypes"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.BuildCreativeModeTabContentsEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.RegistryBuilder",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.RegistryBuilder"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.NewRegistryEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.NewRegistryEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.NewDatapackRegistryEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.NewDatapackRegistryEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.NeoForgeRegistries",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.NeoForgeRegistries"
+  },
+  {
+   "from": "net.neoforged.neoforge.attachment.AttachmentType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.attachment.AttachmentType"
+  },
+  {
+   "from": "net.neoforged.bus.api.ICancellableEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.ICancellableEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.damagesource.DamageContainer",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.damagesource.DamageContainer"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.living.LivingEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LivingEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.living.LivingDeathEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LivingDeathEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.living.LivingFallEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LivingFallEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LivingIncomingDamageEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.EntityInvulnerabilityCheckEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EntityInvulnerabilityCheckEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.EntityJoinLevelEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EntityJoinLevelEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.EntityTeleportEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EntityTeleportEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.player.PlayerEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.PlayerEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.player.PlayerInteractEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.PlayerInteractEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.level.ChunkEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ChunkEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.level.block.BreakBlockEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.BreakBlockEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.IContainerFactory",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.IContainerFactory"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.codec.NeoForgeStreamCodecs",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.codec.NeoForgeStreamCodecs"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.NeoForgeExtraCodecs",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.NeoForgeExtraCodecs"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.BlockRelocability",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.BlockRelocability"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.BlockSnapshot",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.BlockSnapshot"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.conditions.ICondition",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.conditions.ICondition"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.holdersets.OrHolderSet",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.holdersets.OrHolderSet"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.holdersets.AnyHolderSet",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.holdersets.AnyHolderSet"
+  },
+  {
+   "from": "org.apache.maven.artifact.versioning.ComparableVersion",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.ComparableVersion"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.NeoForgeMod",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.NeoForgeMod"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.CommonHooks",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.CommonHooks"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.EventHooks",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EventHooks"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.ItemAttributeModifierEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ItemAttributeModifierEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.entity.living.LivingShieldBlockEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LivingShieldBlockEvent"
+  },
+  {
+   "from": "net.neoforged.bus.api.IEventBus",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.IEventBus"
+  },
+  {
+   "from": "net.neoforged.bus.api.Event",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.Event"
+  },
+  {
+   "from": "net.neoforged.bus.api.EventPriority",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.EventPriority"
+  },
+  {
+   "from": "net.neoforged.bus.api.SubscribeEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.SubscribeEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.NeoForge",
+   "to": "io.github.joelyeen.mekanismfabric.compat.NeoForge"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.DeferredRegister",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.DeferredRegister"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.DeferredHolder",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.DeferredHolder"
+  },
+  {
+   "from": "net.neoforged.neoforge.registries.RegisterEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.registry.RegisterEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.transaction.Transaction",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.transaction.Transaction"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.transaction.TransactionContext",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.transaction.TransactionContext"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.transaction.SnapshotJournal",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.transaction.SnapshotJournal"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.transaction.RootCommitJournal",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.transaction.RootCommitJournal"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.ResourceHandler",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.ResourceHandler"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.ResourceHandlerUtil",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.ResourceHandlerUtil"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.TransferPreconditions",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.TransferPreconditions"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.resource.Resource",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.resource.Resource"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.resource.RegisteredResource",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.resource.RegisteredResource"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.resource.ResourceStack",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.resource.ResourceStack"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.energy.EnergyHandler",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.energy.EnergyHandler"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.energy.EnergyHandlerUtil",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.energy.EnergyHandlerUtil"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.ItemResource",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.item.ItemResource"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.fluid.FluidResource",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.fluid.FluidResource"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.BlockCapability",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.BlockCapability"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.BlockCapabilityCache",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.BlockCapabilityCache"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.ItemCapability",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.ItemCapability"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.EntityCapability",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.EntityCapability"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.ICapabilityProvider",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.ICapabilityProvider"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.IBlockCapabilityProvider",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.IBlockCapabilityProvider"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.RegisterCapabilitiesEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.BaseCapability",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.BaseCapability"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.access.ItemAccess",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.access.ItemAccess"
+  },
+  {
+   "from": "net.neoforged.neoforge.capabilities.Capabilities",
+   "to": "io.github.joelyeen.mekanismfabric.compat.capabilities.Capabilities"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.FluidType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.FluidType"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.FluidStack",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.FluidStack"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.FluidStackTemplate",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.FluidStackTemplate"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.FluidInstance",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.FluidInstance"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.SoundActions",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.SoundActions"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.Lazy",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.Lazy"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.TriPredicate",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.TriPredicate"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.TranslatableEnum",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.TranslatableEnum"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.ValueIOSerializable",
+   "to": "io.github.joelyeen.mekanismfabric.compat.util.ValueIOSerializable"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.PlayerInventoryWrapper",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.access.PlayerInventoryWrapper"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.LivingEntityEquipmentWrapper",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.access.LivingEntityEquipmentWrapper"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.ItemUtil",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.access.ItemUtil"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.handling.IPayloadContext",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.IPayloadContext"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.handling.IPayloadHandler",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.IPayloadHandler"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.PacketDistributor",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.PacketDistributor"
+  },
+  {
+   "from": "net.neoforged.neoforge.client.network.ClientPacketDistributor",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.ClientPacketDistributor"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.registration.PayloadRegistrar",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.PayloadRegistrar"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.RegisterPayloadHandlersEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.server.ServerLifecycleHooks",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.ServerLifecycleHooks"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.ModConfigSpec",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.ModConfigSpec"
+  },
+  {
+   "from": "net.neoforged.fml.config.ModConfig",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.ModConfig"
+  },
+  {
+   "from": "net.neoforged.fml.config.IConfigSpec",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.IConfigSpec"
+  },
+  {
+   "from": "net.neoforged.fml.event.config.ModConfigEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.ModConfigEvent"
+  },
+  {
+   "from": "net.neoforged.fml.ModContainer",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.ModContainer"
+  },
+  {
+   "from": "net.neoforged.fml.loading.FMLPaths",
+   "to": "io.github.joelyeen.mekanismfabric.compat.config.FMLPaths"
+  },
+  {
+   "from": "net.neoforged.fml.loading.FMLEnvironment",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.FMLEnvironment"
+  },
+  {
+   "from": "net.neoforged.fml.util.thread.EffectiveSide",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.EffectiveSide"
+  },
+  {
+   "from": "net.neoforged.fml.LogicalSide",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.LogicalSide"
+  },
+  {
+   "from": "net.neoforged.fml.ModList",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.ModList"
+  },
+  {
+   "from": "net.neoforged.fml.common.EventBusSubscriber",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.EventBusSubscriber"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.tick.ServerTickEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ServerTickEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.tick.LevelTickEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.LevelTickEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.tick.PlayerTickEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.PlayerTickEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.server.ServerStartedEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ServerStartedEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.server.ServerStoppingEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ServerStoppingEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.server.ServerStoppedEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ServerStoppedEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.ItemAbility",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.ItemAbility"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.ItemAbilities",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.ItemAbilities"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.Tags",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.Tags"
+  },
+  {
+   "from": "net.neoforged.api.distmarker.Dist",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.Dist"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.IShearable",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.IShearable"
+  },
+  {
+   "from": "net.neoforged.neoforge.entity.IEntityWithComplexSpawn",
+   "to": "io.github.joelyeen.mekanismfabric.compat.entity.IEntityWithComplexSpawn"
+  },
+  {
+   "from": "net.neoforged.neoforge.entity.PartEntity",
+   "to": "io.github.joelyeen.mekanismfabric.compat.entity.PartEntity"
+  },
+  {
+   "from": "net.neoforged.neoforge.world.inventory.StackCopySlot",
+   "to": "io.github.joelyeen.mekanismfabric.compat.world.inventory.StackCopySlot"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.chunk.TicketController",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.world.chunk.TicketController"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.chunk.TicketHelper",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.world.chunk.TicketHelper"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.chunk.TicketSet",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.world.chunk.TicketSet"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.chunk.LoadingValidationCallback",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.world.chunk.LoadingValidationCallback"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.chunk.RegisterTicketControllersEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.world.chunk.RegisterTicketControllersEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.level.ChunkTicketLevelUpdatedEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ChunkTicketLevelUpdatedEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.level.BlockDropsEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.BlockDropsEvent"
+  },
+  {
+   "from": "net.neoforged.fml.event.IModBusEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.bus.IModBusEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.fluid.FluidUtil",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.fluid.FluidUtil"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.ItemStacksResourceHandler",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.item.ItemStacksResourceHandler"
+  },
+  {
+   "from": "net.neoforged.neoforgespi.language.ModFileScanData",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.scan.ModFileScanData"
+  },
+  {
+   "from": "net.neoforged.neoforgespi.language.IModFileInfo",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.scan.IModFileInfo"
+  },
+  {
+   "from": "net.neoforged.fml.loading.modscan.ModAnnotation",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.scan.ModAnnotation"
+  },
+  {
+   "from": "net.neoforged.neoforge.model.data.ModelData",
+   "to": "io.github.joelyeen.mekanismfabric.compat.model.data.ModelData"
+  },
+  {
+   "from": "net.neoforged.neoforge.model.data.ModelProperty",
+   "to": "io.github.joelyeen.mekanismfabric.compat.model.data.ModelProperty"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.loot.NeoForgeLootContextParams",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.loot.NeoForgeLootContextParams"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.UsernameCache",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.UsernameCache"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.RecipeMatcher",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.RecipeMatcher"
+  },
+  {
+   "from": "net.neoforged.fml.InterModComms",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.InterModComms"
+  },
+  {
+   "from": "net.neoforged.fml.event.lifecycle.InterModEnqueueEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.InterModEnqueueEvent"
+  },
+  {
+   "from": "net.neoforged.fml.event.lifecycle.FMLClientSetupEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.FMLClientSetupEvent"
+  },
+  {
+   "from": "net.neoforged.fml.ModLoader",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.ModLoader"
+  },
+  {
+   "from": "net.neoforged.neoforge.data.loading.DatagenModLoader",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.DatagenModLoader"
+  },
+  {
+   "from": "org.apache.maven.artifact.versioning.ArtifactVersion",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fml.ArtifactVersion"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.tick.EntityTickEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.EntityTickEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.OnDatapackSyncEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.OnDatapackSyncEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.RegisterCauldronInteractionEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.RegisterCauldronInteractionEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.fluid.BucketResourceHandler",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.fluid.BucketResourceHandler"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.tooltip.TooltipAppender",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.tooltip.TooltipAppender"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.RegisterTooltipAppendersEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.RegisterTooltipAppendersEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.event.ModifyDefaultComponentsEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.events.ModifyDefaultComponentsEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.data.GatherDataRegistryEntriesEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.data.DatapackBuiltinEntriesProvider",
+   "to": "io.github.joelyeen.mekanismfabric.compat.data.DatapackBuiltinEntriesProvider"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.event.RegisterConfigurationTasksEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.RegisterConfigurationTasksEvent"
+  },
+  {
+   "from": "net.neoforged.neoforge.network.configuration.ICustomConfigurationTask",
+   "to": "io.github.joelyeen.mekanismfabric.compat.network.ICustomConfigurationTask"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.BiomeModifiers",
+   "to": "io.github.joelyeen.mekanismfabric.compat.world.BiomeModifiers"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.BiomeModifier",
+   "to": "io.github.joelyeen.mekanismfabric.compat.world.BiomeModifier"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.world.StructureModifier",
+   "to": "io.github.joelyeen.mekanismfabric.compat.world.StructureModifier"
+  },
+  {
+   "from": "net.neoforged.neoforge.transfer.item.ResourceHandlerSlot",
+   "to": "io.github.joelyeen.mekanismfabric.compat.transfer.item.ResourceHandlerSlot"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.strategy.BasicStrategy",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.BasicStrategy"
+  },
+  {
+   "from": "net.neoforged.neoforge.common.util.FriendlyByteBufUtil",
+   "to": "io.github.joelyeen.mekanismfabric.compat.common.util.FriendlyByteBufUtil"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.display.FluidStackSlotDisplay",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.display.FluidStackSlotDisplay"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.display.FluidStackContentsFactory",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.display.FluidStackContentsFactory"
+  },
+  {
+   "from": "net.neoforged.neoforge.fluids.crafting.display.ForFluidStacks",
+   "to": "io.github.joelyeen.mekanismfabric.compat.fluids.display.ForFluidStacks"
+  },
+  {
+   "from": "net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent",
+   "to": "io.github.joelyeen.mekanismfabric.compat.client.events.ClientPlayerNetworkEvent"
+  },
+  {
+   "from": "mezz.jei.api.ingredients.IIngredientType",
+   "to": "io.github.joelyeen.mekanismfabric.compat.integration.jei.IIngredientType"
+  },
+  {
+   "from": "mezz.jei.api.ingredients.IIngredientHelper",
+   "to": "io.github.joelyeen.mekanismfabric.compat.integration.jei.IIngredientHelper"
+  },
+  {
+   "from": "dev.emi.emi.api.stack.EmiStack",
+   "to": "io.github.joelyeen.mekanismfabric.compat.integration.emi.EmiStack"
+  },
+  {
+   "from": "net.neoforged.neoforge.client",
+   "to": "io.github.joelyeen.mekanismfabric.compat.client"
+  }
+ ],
+ "patches": [
+  {
+   "file": "mekanism/common/entity/EntityFlame.java",
+   "find": "            level().restoringBlockSnapshots = true;\n",
+   "replace": "",
+   "why": "NeoForge-only flag on Level; nothing reads it here"
+  },
+  {
+   "file": "mekanism/common/entity/EntityFlame.java",
+   "find": "            level().restoringBlockSnapshots = false;\n",
+   "replace": "",
+   "why": "see above"
+  },
+  {
+   "file": "mekanism/common/network/PacketUtils.java",
+   "find": ", ConnectionType.NEOFORGE)",
+   "replace": ")",
+   "why": "vanilla buffer has no connection type"
+  },
+  {
+   "file": "mekanism/common/network/PacketUtils.java",
+   "find": "import net.neoforged.neoforge.network.connection.ConnectionType;\n",
+   "replace": "",
+   "why": "see above"
+  },
+  {
+   "file": "mekanism/common/tags/MekanismTags.java",
+   "find": "ItemTags.create(",
+   "replace": "net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, ",
+   "why": "vanilla tag classes have no create(Identifier)"
+  },
+  {
+   "file": "mekanism/common/tags/MekanismTags.java",
+   "find": "BlockTags.create(",
+   "replace": "net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.BLOCK, ",
+   "why": "vanilla tag classes have no create(Identifier)"
+  },
+  {
+   "file": "mekanism/common/tags/MekanismTags.java",
+   "find": "FluidTags.create(",
+   "replace": "net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.FLUID, ",
+   "why": "vanilla tag classes have no create(Identifier)"
+  },
+  {
+   "file": "mekanism/common/content/qio/SearchQueryParser.java",
+   "find": "Item.TooltipContext.of(player.level(), player)",
+   "replace": "Item.TooltipContext.of(player.level())",
+   "why": "vanilla context takes only a level"
+  },
+  {
+   "file": "mekanism/common/registration/impl/ItemRegistryObject.java",
+   "find": "new ItemStackTemplate(this, count)",
+   "replace": "new ItemStackTemplate(this.value(), count)",
+   "why": "vanilla ctor takes the item"
+  },
+  {
+   "file": "mekanism/common/util/ResourceUtils.java",
+   "find": "new ItemStackTemplate(resource.typeHolder(), resource.getComponentsPatch())",
+   "replace": "new ItemStackTemplate(resource.typeHolder(), 1, resource.getComponentsPatch())",
+   "why": "vanilla ctor also takes a count"
+  },
+  {
+   "file": "mekanism/common/content/sps/SPSMultiblockData.java",
+   "find": "lightningBolt.setDamage(0);",
+   "replace": "lightningBolt.setVisualOnly(true);",
+   "why": "visual-only bolts do no damage"
+  },
+  {
+   "file": "mekanism/common/lib/radiation/Meltdown.java",
+   "find": "hurtEntities(toBlow);",
+   "replace": "hurtEntities();",
+   "why": "vanilla takes no list"
+  },
+  {
+   "file": "mekanism/api/chemical/ChemicalStack.java",
+   "find": "getData(attributeType)",
+   "replace": "getData(null, attributeType)",
+   "why": "datamap lookup takes a registry access first"
+  },
+  {
+   "file": "mekanism/api/chemical/ChemicalAttributeValidator.java",
+   "find": "instance.getData(attributeType)",
+   "replace": "instance.getData(null, attributeType)",
+   "why": "datamap lookup takes a registry access first"
+  },
+  {
+   "file": "mekanism/common/content/qio/QIOGlobalItemLookup.java",
+   "find": "new SavedDataType<>(",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.SavedDataTypes.create(",
+   "why": "vanilla SavedDataType needs a data fix type"
+  },
+  {
+   "file": "mekanism/common/lib/frequency/FrequencyControllerManager.java",
+   "find": "new SavedDataType<>(",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.SavedDataTypes.create(",
+   "why": "vanilla SavedDataType needs a data fix type"
+  },
+  {
+   "file": "mekanism/common/lib/inventory/personalstorage/PersonalStorageData.java",
+   "find": "new SavedDataType<>(",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.SavedDataTypes.create(",
+   "why": "vanilla SavedDataType needs a data fix type"
+  },
+  {
+   "file": "mekanism/api/recipes/ingredients/ItemStackIngredient.java",
+   "find": "vanillaIngredient.isCustom()",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.IngredientHelper.isCustom(vanillaIngredient)",
+   "why": "Neo Ingredient#isCustom"
+  },
+  {
+   "file": "mekanism/api/recipes/ingredients/ItemStackIngredient.java",
+   "find": "!unsized.isCustom()",
+   "replace": "!io.github.joelyeen.mekanismfabric.compat.util.IngredientHelper.isCustom(unsized)",
+   "why": "Neo Ingredient#isCustom"
+  },
+  {
+   "file": "mekanism/api/recipes/ingredients/ItemStackIngredient.java",
+   "find": "unsized.getValues().unwrapKey()",
+   "replace": "unsized.values.unwrapKey()",
+   "why": "Ingredient.values is widened"
+  },
+  {
+   "file": "mekanism/common/recipe/lookup/cache/type/ItemInputCache.java",
+   "find": "!input.isCustom()",
+   "replace": "!io.github.joelyeen.mekanismfabric.compat.util.IngredientHelper.isCustom(input)",
+   "why": "Neo Ingredient#isCustom"
+  },
+  {
+   "file": "mekanism/api/recipes/ingredients/chemical/SimpleChemicalIngredient.java",
+   "find": "values.isImmediatelyResolvable()",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.HolderSetHelper.isImmediatelyResolvable(values)",
+   "why": "Neo HolderSet#isImmediatelyResolvable"
+  },
+  {
+   "file": "mekanism/api/datamaps/holderset/DataMapHolderSetMerger.java",
+   "find": "firstValue.isImmediatelyResolvable() && secondValue.isImmediatelyResolvable()",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.HolderSetHelper.isImmediatelyResolvable(firstValue) && io.github.joelyeen.mekanismfabric.compat.util.HolderSetHelper.isImmediatelyResolvable(secondValue)",
+   "why": "Neo HolderSet#isImmediatelyResolvable"
+  },
+  {
+   "file": "mekanism/common/inventory/container/slot/TransactionalSlot.java",
+   "find": "getSlotIndex()",
+   "replace": "getContainerSlot()",
+   "why": "vanilla name"
+  },
+  {
+   "file": "mekanism/common/registration/impl/CreativeTabDeferredRegister.java",
+   "find": "CreativeModeTab.builder()",
+   "replace": "CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)",
+   "why": "vanilla builder takes a position"
+  },
+  {
+   "file": "mekanism/common/registration/impl/CreativeTabDeferredRegister.java",
+   "find": "\n                  .withTabFactory(MekanismCreativeTab::new);",
+   "replace": ";",
+   "why": "no tab factory on Fabric; the label color override is dropped"
+  },
+  {
+   "file": "mekanism/common/registration/impl/TileEntityTypeDeferredRegister.java",
+   "find": "new BlockEntityType<>(factory, block.value())",
+   "replace": "new BlockEntityType<>(factory, java.util.Set.of(block.value()))",
+   "why": "vanilla takes a set of valid blocks"
+  },
+  {
+   "file": "mekanism/common/content/gear/mekasuit/ModuleHydrostaticRepulsorUnit.java",
+   "find": "player.getFluidInteraction().isInFluidMatching(player, (entity, type, _) -> entity.canSwimInFluidType(type))",
+   "replace": "player.isInWater()",
+   "why": "fluid interaction is not available; only water counts"
+  },
+  {
+   "file": "mekanism/common/registration/impl/FluidDeferredRegister.java",
+   "find": "LivingEntity.LAVA_SLOW_FLOW_SCALE",
+   "replace": "0.0023333333333333335D",
+   "why": "vanilla constant is private"
+  },
+  {
+   "file": "mekanism/common/registration/impl/FluidDeferredRegister.java",
+   "find": "bucket.emptyContents(null, world, pos, null, stack)",
+   "replace": "bucket.emptyContents(null, world, pos, null)",
+   "why": "no container stack parameter on vanilla"
+  },
+  {
+   "file": "mekanism/common/inventory/container/QIOItemViewerContainer.java",
+   "find": "Identifier::compareNamespaced",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.IdentifierUtil::compareNamespaced",
+   "why": "Neo Identifier#compareNamespaced"
+  },
+  {
+   "file": "mekanism/common/util/WorldUtils.java",
+   "find": "b.getModifiedClimateSettings().downfall()",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.util.BiomeHelper.downfall(b)",
+   "why": "no downfall accessor on vanilla biomes"
+  },
+  {
+   "file": "mekanism/common/registration/impl/CreativeTabDeferredRegister.java",
+   "find": "    public static class MekanismCreativeTab extends CreativeModeTab {\n\n        protected MekanismCreativeTab(CreativeModeTab.Builder builder) {\n            super(builder);\n        }\n\n        @Override\n        public int getLabelColor() {\n            return SpecialColors.TEXT_TITLE.argb();\n        }\n    }\n",
+   "replace": "",
+   "why": "tab subclass relied on NeoForge tab factory; label color override dropped"
+  },
+  {
+   "file": "mekanism/common/network/to_client/configuration/SyncAllSecurityData.java",
+   "find": "new Type(ID)",
+   "replace": "new Type(ID.toString())",
+   "why": "vanilla task type id is a string"
+  },
+  {
+   "file": "mekanism/common/network/to_client/configuration/SyncAllSecurityData.java",
+   "find": "listener().finishCurrentTask(type())",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.network.ConfigurationTaskBridge.finishCurrentTask(listener(), type())",
+   "why": "finishCurrentTask is private in vanilla"
+  },
+  {
+   "file": "mekanism/api/gear/config/ModuleEnumConfig.java",
+   "find": "NeoForgeStreamCodecs.enumCodec(",
+   "replace": "NeoForgeStreamCodecs.<net.minecraft.network.FriendlyByteBuf, TYPE>enumCodec(",
+   "why": "buffer type cannot be inferred through map"
+  },
+  {
+   "file": "mekanism/common/content/gear/mekatool/ModuleFarmingUnit.java",
+   "find": "DataMapHooks.getAllTransformers(holder)",
+   "replace": "holder.value().transforms()",
+   "why": "transformers are vanilla data now"
+  },
+  {
+   "file": "mekanism/common/content/gear/mekatool/ModuleFarmingUnit.java",
+   "find": "import net.neoforged.neoforge.common.DataMapHooks;\n",
+   "replace": "",
+   "why": "see above"
+  },
+  {
+   "file": "mekanism/client/key/MekKeyBinding.java",
+   "find": "public class MekKeyBinding extends KeyMapping {",
+   "replace": "public class MekKeyBinding extends io.github.joelyeen.mekanismfabric.compat.client.settings.ConflictKeyMapping {",
+   "why": "NeoForge's KeyMapping constructor with conflict context and modifier"
+  },
+  {
+   "file": "mekanism/client/key/MekKeyBinding.java",
+   "find": "return isDown && (isConflictContextAndModifierActive() || isToggleable());",
+   "replace": "return super.isDown() && (isConflictContextAndModifierActive() || isToggleable());",
+   "why": "vanilla's isDown field is private"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderer.java",
+   "find": "FluidTintSource tintSource = fluidModel.fluidTintSource();",
+   "replace": "net.minecraft.client.color.block.BlockTintSource tintSource = fluidModel.tintSource();",
+   "why": "vanilla fluid models carry a plain block tint source"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderer.java",
+   "find": "return tintSource.color(typedInstance.typeHolder().value().defaultFluidState());",
+   "replace": "return tintSource.color(typedInstance.typeHolder().value().defaultFluidState().createLegacyBlock());",
+   "why": "BlockTintSource takes a block state"
+  },
+  {
+   "file": "mekanism/client/gui/VirtualSlotContainerScreen.java",
+   "find": "    @Override\n    protected void renderSlotContents(GuiGraphicsExtractor graphics, ItemStack itemStack, Slot slot, @Nullable String itemCount) {\n        //Note: Technically we don't need to override this as we override the one caller in extractSlot to not call it for virtual slots,\n        // but having it here in case we end up calling it from somewhere else doesn't hurt\n        if (slot instanceof IVirtualSlot virtualSlot) {\n            virtualSlot.updateRenderInfo(itemStack, slot == this.hoveredSlot, false, itemCount);\n        } else {\n            //If we are not a virtual slot, the super method is good enough\n            super.renderSlotContents(graphics, itemStack, slot, itemCount);\n        }\n    }\n\n",
+   "replace": "",
+   "why": "renderSlotContents does not exist in vanilla 26.3; extractSlot already handles virtual slots"
+  },
+  {
+   "file": "mekanism/client/gui/VirtualSlotContainerScreen.java",
+   "find": "this.minecraft.options.keyPickItem.isActiveAndMatches(mouseKey)",
+   "replace": "net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper.isActiveAndMatches(this.minecraft.options.keyPickItem, event)",
+   "why": "KeyMapping.isActiveAndMatches moved to Fabric KeyMappingHelper"
+  },
+  {
+   "file": "mekanism/client/gui/GuiMekanism.java",
+   "find": "protected void slotClicked(Slot slot, int slotId, int buttonNum, ContainerInput containerInput) {\n        super.slotClicked(slot, slotId, buttonNum, containerInput);",
+   "replace": "protected void slotClicked(Slot slot, int slotId, MouseButtonEvent event, ContainerInput containerInput) {\n        super.slotClicked(slot, slotId, event, containerInput);",
+   "why": "vanilla 26.3 passes a MouseButtonEvent"
+  },
+  {
+   "file": "mekanism/client/gui/GuiMekanism.java",
+   "find": "    @Nullable\n    protected GuiElement findElementOver(double mouseX, double mouseY) {",
+   "replace": "    @Override\n    public int getLeftPos() {\n        return leftPos;\n    }\n\n    @Override\n    public int getTopPos() {\n        return topPos;\n    }\n\n    @Override\n    public int getImageWidth() {\n        return imageWidth;\n    }\n\n    @Override\n    public int getImageHeight() {\n        return imageHeight;\n    }\n\n    @Nullable\n    protected GuiElement findElementOver(double mouseX, double mouseY) {",
+   "why": "NeoForge IAbstractContainerScreenExtension provided these getters; implement directly"
+  },
+  {
+   "file": "mekanism/client/gui/GuiMekanism.java",
+   "find": "    @Nullable\n    @Override\n    public ComponentPath handleTabNavigation(FocusNavigationEvent.TabNavigation navigation) {\n        //Note: We have to AT this method and the arrow navigation one, as Screen explicitly calls super.nextFocusPath,\n        // so we can't get away with just overriding getFocusPath\n        if (windows.isEmpty()) {\n            return super.handleTabNavigation(navigation);\n        }\n        return handleNavigationWithWindows(navigation, ContainerEventHandler::handleTabNavigation);\n    }\n\n    @Nullable\n    @Override\n    public ComponentPath handleArrowNavigation(FocusNavigationEvent.ArrowNavigation navigation) {\n        if (windows.isEmpty()) {\n            return super.handleArrowNavigation(navigation);\n        }\n        return handleNavigationWithWindows(navigation, ContainerEventHandler::handleArrowNavigation);\n    }\n\n",
+   "replace": "    @Nullable\n    @Override\n    public ComponentPath nextFocusPath(FocusNavigationEvent navigation) {\n        //Note: In 26.3 the tab/arrow handling is private inside ContainerEventHandler, so we hook the public entry point instead\n        if (windows.isEmpty()) {\n            return super.nextFocusPath(navigation);\n        }\n        return handleNavigationWithWindows(navigation, ContainerEventHandler::nextFocusPath);\n    }\n",
+   "why": "tab/arrow navigation handlers are private in ContainerEventHandler now"
+  },
+  {
+   "file": "mekanism/client/render/hud/MekaSuitEnergyLevel.java",
+   "find": "minecraft.gui.hud.leftHeight += 8",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.client.gui.HudHeights.left += 8",
+   "why": "Hud.leftHeight removed"
+  },
+  {
+   "file": "mekanism/client/render/hud/MekaSuitEnergyLevel.java",
+   "find": "graphics.guiHeight() - minecraft.gui.hud.leftHeight + 2",
+   "replace": "graphics.guiHeight() - io.github.joelyeen.mekanismfabric.compat.client.gui.HudHeights.left + 2",
+   "why": "Hud.leftHeight removed"
+  },
+  {
+   "file": "mekanism/client/render/hud/MekanismStatusOverlay.java",
+   "find": "Math.max(minecraft.gui.hud.leftHeight, minecraft.gui.hud.rightHeight)",
+   "replace": "Math.max(io.github.joelyeen.mekanismfabric.compat.client.gui.HudHeights.left, io.github.joelyeen.mekanismfabric.compat.client.gui.HudHeights.right)",
+   "why": "Hud heights removed"
+  },
+  {
+   "file": "mekanism/client/gui/recipe_book/MekanismRecipeButton.java",
+   "find": "Item.TooltipContext.of(minecraft.level, minecraft.player)",
+   "replace": "Item.TooltipContext.of(minecraft.level)",
+   "why": "TooltipContext.of(level, player) gone"
+  },
+  {
+   "file": "mekanism/client/gui/element/bar/GuiTankBar.java",
+   "find": "TooltipContext.of(minecraft.level, minecraft.player)",
+   "replace": "TooltipContext.of(minecraft.level)",
+   "why": "TooltipContext.of(level, player) gone"
+  },
+  {
+   "file": "mekanism/client/gui/item/GuiDictionary.java",
+   "find": "Slot slot = getHoveredSlot();",
+   "replace": "Slot slot = hoveredSlot;",
+   "why": "getSlotUnderMouse equivalent"
+  },
+  {
+   "file": "mekanism/client/gui/GuiModuleTweaker.java",
+   "find": ".getSlotIndex()",
+   "replace": ".getContainerSlot()",
+   "why": "vanilla name"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "}, (entity, renderState) -> {\n            if (renderState instanceof HumanoidRenderState state) {",
+   "replace": "}, (LivingEntity entity, LivingEntityRenderState renderState) -> {\n            if (renderState instanceof HumanoidRenderState state) {",
+   "why": "give the modifier lambda concrete types"
+  },
+  {
+   "file": "mekanism/client/render/armor/MekaSuitArmor.java",
+   "find": "state.partialTick",
+   "replace": "net.minecraft.client.Minecraft.getInstance().getDeltaTracker().getGameTimeDeltaPartialTick(false)",
+   "why": "render states no longer carry partialTick"
+  },
+  {
+   "file": "mekanism/client/gui/element/GuiElement.java",
+   "find": "    @Override\n    public int getLabelTextColor() {",
+   "replace": "    @Nullable\n    protected Integer labelTextColor;\n\n    public int getLabelTextColor() {",
+   "why": "label colour is a NeoForge AbstractWidget addition"
+  },
+  {
+   "file": "mekanism/client/render/tileentity/RenderPersonalChest.java",
+   "find": "    @Nullable\n    @Override\n    protected SpriteId getCustomSprite",
+   "replace": "    @Nullable\n    protected SpriteId getCustomSprite",
+   "why": "ChestRenderer.getCustomSprite does not exist in 26.3; TODO custom chest sprite"
+  },
+  {
+   "file": "mekanism/client/render/RenderTickHandler.java",
+   "find": "blockStateModel.hasMaterialFlag(world, blastingTarget, state, BakedQuad.FLAG_TRANSLUCENT)",
+   "replace": "blockStateModel.hasMaterialFlag(world, blastingTarget, state, io.github.joelyeen.mekanismfabric.compat.client.BakedQuadFlags.TRANSLUCENT)",
+   "why": "flag constant"
+  },
+  {
+   "file": "mekanism/client/render/RenderTickHandler.java",
+   "find": "occlusionShape, interactionShape, subEvent.getCustomRenderers());",
+   "replace": "occlusionShape, interactionShape);",
+   "why": "BlockOutlineRenderState has no custom renderer list"
+  },
+  {
+   "file": "mekanism/client/render/RenderTickHandler.java",
+   "find": "new BlockOutlineRenderState(blastingTarget, isBlockTranslucent, highContrast, shape, subEvent.getCustomRenderers());",
+   "replace": "new BlockOutlineRenderState(blastingTarget, isBlockTranslucent, highContrast, shape);",
+   "why": "BlockOutlineRenderState has no custom renderer list"
+  },
+  {
+   "file": "mekanism/client/render/outline/ProxyOutlineRenderer.java",
+   "find": "state.customRenderers()",
+   "replace": "java.util.List.<CustomBlockOutlineRenderer>of()",
+   "why": "BlockOutlineRenderState has no custom renderer list"
+  },
+  {
+   "file": "mekanism/client/particle/LaserParticle.java",
+   "find": "public class LaserParticle extends Particle {\n",
+   "replace": "public class LaserParticle extends Particle {\n\n    public Vec3 getPos() {\n        return new Vec3(x, y, z);\n    }\n",
+   "why": "Particle.getPos removed"
+  },
+  {
+   "file": "mekanism/client/render/tileentity/RenderNutritionalLiquifier.java",
+   "find": "            super(level,\n                  pos.getX() + 0.5 + (random.nextFloat() - 0.5D) * 0.3D,\n                  pos.getY() + 0.55 + (random.nextFloat() - 0.5D) * 0.3D,\n                  pos.getZ() + 0.5 + (random.nextFloat() - 0.5D) * 0.3D,\n                  (random.nextFloat() - 0.5D) * 0.075,\n                  random.nextDouble() * 0.1D + 0.05D,\n                  (random.nextFloat() - 0.5D) * 0.075,\n                  itemSprite == null ? Minecraft.getInstance().getAtlasManager().getAtlasOrThrow(AtlasIds.ITEMS).missingSprite() : itemSprite.sprite()\n            );",
+   "replace": "            super(level,\n                  pos.getX() + 0.5 + (random.nextFloat() - 0.5D) * 0.3D,\n                  pos.getY() + 0.55 + (random.nextFloat() - 0.5D) * 0.3D,\n                  pos.getZ() + 0.5 + (random.nextFloat() - 0.5D) * 0.3D,\n                  itemSprite == null ? Minecraft.getInstance().getAtlasManager().getAtlasOrThrow(AtlasIds.ITEMS).missingSprite() : itemSprite.sprite()\n            );\n            setParticleSpeed((random.nextFloat() - 0.5D) * 0.075, random.nextDouble() * 0.1D + 0.05D, (random.nextFloat() - 0.5D) * 0.075);",
+   "why": "BreakingItemParticle has no velocity constructor"
+  },
+  {
+   "file": "mekanism/client/gui/element/GuiElementHolder.java",
+   "find": "int argb = sprite.getPixelARGB(0, HOLDER_BORDER_SIZE + 1, HOLDER_BORDER_SIZE + 1);",
+   "replace": "int argb = 0;//TODO 26.3: read pixel from sprite.contents(); falls back to the default colour below",
+   "why": "pixel access API not mapped yet"
+  },
+  {
+   "file": "mekanism/client/gui/VirtualSlotContainerScreen.java",
+   "find": "protected final void extractSlotHighlightBack",
+   "replace": "protected final void extractSlotHighlightBack",
+   "why": "noop"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "ArmorStandModel.RIGHT_BODY_STICK",
+   "replace": "\"right_body_stick\"",
+   "why": "private constant"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "ArmorStandModel.LEFT_BODY_STICK",
+   "replace": "\"left_body_stick\"",
+   "why": "private constant"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "ArmorStandModel.SHOULDER_STICK",
+   "replace": "\"shoulder_stick\"",
+   "why": "private constant"
+  },
+  {
+   "file": "mekanism/client/gui/GuiMekanism.java",
+   "find": "    @Override\n    public int getLeftPos() {",
+   "replace": "    @Nullable\n    public Slot getHoveredSlot() {\n        return hoveredSlot;\n    }\n\n    @Override\n    public int getLeftPos() {",
+   "why": "NeoForge getSlotUnderMouse equivalent"
+  },
+  {
+   "file": "mekanism/client/gui/element/custom/GuiDictionaryTarget.java",
+   "find": "stack.getAllEnchantments(gui().registryAccess().lookupOrThrow(Registries.ENCHANTMENT))",
+   "replace": "stack.getOrDefault(DataComponents.ENCHANTMENTS, ItemEnchantments.EMPTY)",
+   "why": "getAllEnchantments is a NeoForge extension"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderPipelines.java",
+   "find": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/armor_translucent_glint\"),",
+   "replace": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/armor_translucent_glint\").toString(),",
+   "why": "OitPipelineSet takes a String name"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderPipelines.java",
+   "find": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/sps\"),",
+   "replace": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/sps\").toString(),",
+   "why": "OitPipelineSet takes a String name"
+  },
+  {
+   "file": "mekanism/client/render/RenderPropertiesProvider.java",
+   "find": "0, 0, 0, mainState)\n                                  .updateSprite(mainState, mainPos).setPower",
+   "replace": "0, 0, 0, mainState, mainPos)\n                                  .setPower",
+   "why": "TerrainParticle takes the pos in its constructor"
+  },
+  {
+   "file": "mekanism/client/render/RenderPropertiesProvider.java",
+   "find": "d6 - 0.5, state).updateSprite(state, pos));",
+   "replace": "d6 - 0.5, state, pos));",
+   "why": "TerrainParticle takes the pos in its constructor"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.blockstate.EnergyCubeModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.blockstate.HolidayBasedModelSelector;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.blockstate.QIODriveArrayBlockStateModel.Unbaked;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.blockstate.QIORedstoneAdapterModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.blockstate.TransmitterBlockStateModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.energycube.EnergyCubeBaseLoader;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.item.ComponentItemModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "import mekanism.client.model.item.QIODriveArrayItemModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "        event.register(Mekanism.rl(\"qio_drive_item\"), QIODriveArrayItemModel.Unbaked.MAP_CODEC);\n        event.register(Mekanism.rl(\"component_item\"), ComponentItemModel.Unbaked.MAP_CODEC);\n",
+   "replace": "        //TODO: qio_drive_item and component_item item models (NeoForge-only model API)\n",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "        event.registerModel(EnergyCubeModel.Unbaked.ID, EnergyCubeModel.Unbaked.MAP_CODEC);\n        event.registerModel(QIORedstoneAdapterModel.Unbaked.ID, QIORedstoneAdapterModel.Unbaked.MAP_CODEC);\n        event.registerModel(TransmitterBlockStateModel.Unbaked.ID, TransmitterBlockStateModel.Unbaked.MAP_CODEC);\n        event.registerModel(Mekanism.rl(\"qio_drive\"), Unbaked.MAP_CODEC);\n        event.registerModel(Mekanism.rl(\"holiday_selector\"), HolidayBasedModelSelector.MAP_CODEC);\n",
+   "replace": "        //TODO: energy cube, QIO redstone adapter, transmitter, QIO drive and holiday selector block state models (NeoForge-only model API)\n",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/ClientRegistration.java",
+   "find": "        event.register(EnergyCubeBaseLoader.ID, EnergyCubeBaseLoader.INSTANCE);\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/render/item/block/RenderEnergyCubeItem.java",
+   "find": "import mekanism.client.model.blockstate.EnergyCubeModel;\n",
+   "replace": "",
+   "why": "custom NeoForge model classes are stubbed out for now (see docs/PORTING.md, model layer)"
+  },
+  {
+   "file": "mekanism/client/render/item/block/RenderEnergyCubeItem.java",
+   "find": "        if (blockStateModel instanceof EnergyCubeModel energyCubeModel) {\n            List<BlockStateModelPart> partList = modelRenderState.setupModel(ModelUtil.IDENTITY, (energyCubeModel.materialFlags() & BakedQuad.FLAG_TRANSLUCENT) != 0);\n            energyCubeModel.collectParts(partList, sideStates);\n            modelRenderState.tintLayers().add(tier.getBaseTier().getPackedColor());\n        } else {\n            //weird, but ok, try to render something\n            mc().getBlockModelResolver().update(modelRenderState, blockState, ModelUtil.BLOCK_DISPLAY_NO_CONTEXT);\n        }\n",
+   "replace": "        //Fabric port: the side states (stored config) select the port/led parts of the multipart blockstate through BlockEnergyCube.SIDE_PROPERTIES\n        for (RelativeSide side : RelativeSide.VALUES) {\n            var sideProperty = mekanism.common.block.BlockEnergyCube.SIDE_PROPERTIES.get(side);\n            if (blockState.hasProperty(sideProperty)) {\n                blockState = blockState.setValue(sideProperty, sideStates[side.ordinal()]);\n            }\n        }\n        mc().getEntityRenderDispatcher().blockModelResolver.update(modelRenderState, blockState, ModelUtil.BLOCK_DISPLAY_NO_CONTEXT);\n",
+   "why": "the item has to show the ports/leds of its stored side config; the multipart blockstate is selected by the side_* properties"
+  },
+  {
+   "file": "mekanism/client/render/item/block/RenderFluidTankItem.java",
+   "find": "mc().getBlockModelResolver()",
+   "replace": "mc().getEntityRenderDispatcher().blockModelResolver",
+   "why": "accessor via AW"
+  },
+  {
+   "file": "mekanism/client/ModelUtil.java",
+   "find": "Minecraft.getInstance().getBlockModelResolver()",
+   "replace": "Minecraft.getInstance().getEntityRenderDispatcher().blockModelResolver",
+   "why": "accessor via AW"
+  },
+  {
+   "file": "mekanism/client/ModelUtil.java",
+   "find": "        fillAdditionalProperties(resolvedModel, builder);\n",
+   "replace": "",
+   "why": "NeoForge additional model properties do not exist"
+  },
+  {
+   "file": "mekanism/client/ModelUtil.java",
+   "find": "    /// copied from Neo [net.neoforged.neoforge.client.extensions.ResolvedModelExtension] as it's private\n    private static void fillAdditionalProperties(@Nullable ResolvedModel model, ContextMap.Builder propertiesBuilder) {\n        if (model != null) {\n            fillAdditionalProperties(model.parent(), propertiesBuilder);\n            //noinspection OverrideOnly\n            model.wrapped().fillAdditionalProperties(propertiesBuilder);\n        }\n    }\n\n",
+   "replace": "",
+   "why": "NeoForge additional model properties do not exist"
+  },
+  {
+   "file": "mekanism/client/model/BaseModelCache.java",
+   "find": "resolvedModel.getTopGeometry().bake(resolvedModel.getTopTextureSlots(), settings.baker, modelState, resolvedModel, ModelUtil.partVisibility(resolvedModel, visibility))",
+   "replace": "resolvedModel.getTopGeometry().bake(resolvedModel.getTopTextureSlots(), settings.baker, modelState, resolvedModel)/*TODO: part visibility is not applied*/",
+   "why": "vanilla bake has no extra properties"
+  },
+  {
+   "file": "mekanism/client/model/BaseModelCache.java",
+   "find": "(modelPart.materialFlags() & BakedQuad.FLAG_TRANSLUCENT) != 0",
+   "replace": "(modelPart.materialFlags() & io.github.joelyeen.mekanismfabric.compat.client.BakedQuadFlags.TRANSLUCENT) != 0",
+   "why": "flag constant"
+  },
+  {
+   "file": "mekanism/client/render/outline/Outlines.java",
+   "find": "BakedQuad.FLAG_TRANSLUCENT",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.client.BakedQuadFlags.TRANSLUCENT",
+   "why": "flag constant"
+  },
+  {
+   "file": "mekanism/client/render/outline/Outlines.java",
+   "find": "                    proxyState = new BlockOutlineRenderState(actualPos, isBlockTranslucent, highContrast, shape, collisionShape, occlusionShape, interactionShape,\n                          Collections.emptyList());",
+   "replace": "                    proxyState = new BlockOutlineRenderState(actualPos, isBlockTranslucent, highContrast, shape, collisionShape, occlusionShape, interactionShape);",
+   "why": "no custom renderer list"
+  },
+  {
+   "file": "mekanism/client/render/outline/Outlines.java",
+   "find": "new BlockOutlineRenderState(actualPos, isBlockTranslucent, highContrast, shape, Collections.emptyList());",
+   "replace": "new BlockOutlineRenderState(actualPos, isBlockTranslucent, highContrast, shape);",
+   "why": "no custom renderer list"
+  },
+  {
+   "file": "mekanism/client/render/item/block/FoilableBlockModelRenderState.java",
+   "find": "submitNodeCollector.submitMultiLayerBlockModel(poseStack, modelPartsCopy, hasTranslucency, tints, externalLightCoords, overlayCoords, outlineColor);",
+   "replace": "submitNodeCollector.submitBlockModel(poseStack, this.renderType, modelPartsCopy, tints, externalLightCoords, overlayCoords, outlineColor);",
+   "why": "no multi layer submit; use the state's render type"
+  },
+  {
+   "file": "mekanism/common/block/transmitter/BlockTransmitter.java",
+   "find": "if (!context.isHoldingItem(MekanismItems.CONFIGURATOR.value())) {",
+   "replace": "if (!(context instanceof EntityCollisionContext holdingContext) || holdingContext.getEntity() == null || !context.isHoldingItem(MekanismItems.CONFIGURATOR.value())) {",
+   "why": "Fabric's registry sync initialises block state caches (calling getShape with the empty context) while the block is being registered, before items exist; only touch the configurator holder when an entity is present"
+  },
+  {
+   "file": "mekanism/common/recipe/MekanismRecipeType.java",
+   "find": "        this.recipeBookType = RecipeBookType.valueOf(bookName.toUpperCase(Locale.ROOT));",
+   "replace": "        //TODO: NeoForge enum extension of RecipeBookType (MEKANISM_*) is not available on Fabric; the recipe book is inert, so use the vanilla crafting type as a placeholder\n        this.recipeBookType = RecipeBookType.CRAFTING;",
+   "why": "RecipeBookType has no MEKANISM_* constants without NeoForge's enum extensions"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderPipelines.java",
+   "find": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/armor_translucent_glint\").toString(),",
+   "replace": "OitPipelineSet.builder(\"mekanism_armor_translucent_glint\",",
+   "why": "OitPipelineSet appends the name to a minecraft: path, so a namespaced id is an invalid identifier"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderPipelines.java",
+   "find": "OitPipelineSet.builder(Mekanism.rl(\"pipeline/sps\").toString(),",
+   "replace": "OitPipelineSet.builder(\"mekanism_sps\",",
+   "why": "same as above"
+  },
+  {
+   "file": "mekanism/client/ClientRegistrationUtil.java",
+   "find": "            ), registryObject, registryObject.getFlowingFluid());",
+   "replace": "            ), registryObject, registryObject.getFlowingFluid());\n            io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.Entry fallback = new io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.Entry(\n                  fluidType.stillTexture, fluidType.flowingTexture, fluidType.color);\n            io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.register(registryObject.value(), fallback);\n            io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.register(registryObject.getFlowingFluid().value(), fallback);",
+   "why": "Vanilla's FluidStateModelSet is not extended yet, so modded fluid textures/colours are kept in a compat map"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderer.java",
+   "find": "    public static TextureAtlasSprite getFluidTexture(Fluid fluid, FluidTextureType type) {\n",
+   "replace": "    public static TextureAtlasSprite getFluidTexture(Fluid fluid, FluidTextureType type) {\n        io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.Entry fallback = io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.get(fluid);\n        if (fallback != null) {\n            return Minecraft.getInstance().getAtlasManager().getAtlasOrThrow(AtlasIds.BLOCKS).getSprite(type == FluidTextureType.STILL ? fallback.still() : fallback.flowing());\n        }\n",
+   "why": "modded fluids are not in vanilla's fluid model set"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderer.java",
+   "find": "    public static int getColorARGB(TypedInstance<Fluid> typedInstance) {\n",
+   "replace": "    public static int getColorARGB(TypedInstance<Fluid> typedInstance) {\n        io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.Entry fallback = io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.get(typedInstance.typeHolder().value());\n        if (fallback != null) {\n            return fallback.color();\n        }\n",
+   "why": "modded fluids are not in vanilla's fluid model set"
+  },
+  {
+   "file": "mekanism/common/util/UpgradeUtils.java",
+   "find": "        return DataComponentPatch.builder()\n              .set(dataComponent(), upgrade)\n              .build();",
+   "replace": "        return DataComponentPatch.builder()\n              .set(dataComponent(), upgrade)\n              .set(net.minecraft.core.component.DataComponents.ITEM_NAME, net.minecraft.network.chat.Component.empty().append(upgrade.value().displayName()).append(net.minecraft.network.chat.Component.literal(\" \")).append(net.minecraft.network.chat.Component.translatable(\"item.mekanism.upgrade\")))\n              .build();",
+   "why": "26.x names items from ITEM_NAME; per-type display name"
+  },
+  {
+   "file": "mekanism/common/content/gear/ModuleHelper.java",
+   "find": "              .set(dataComponent(), module);\n        if (rarity",
+   "replace": "              .set(dataComponent(), module)\n              .set(net.minecraft.core.component.DataComponents.ITEM_NAME, net.minecraft.network.chat.Component.translatable(module.value().getTranslationKey()));\n        if (rarity",
+   "why": "26.x names items from ITEM_NAME; per-type display name"
+  },
+  {
+   "file": "mekanism/common/block/transmitter/BlockTransmitter.java",
+   "find": "    private static final Short2ObjectMap<VoxelShape> cachedShapes = Short2ObjectMaps.synchronize(new Short2ObjectOpenHashMap<>());\n",
+   "replace": "    private static final Short2ObjectMap<VoxelShape> cachedShapes = Short2ObjectMaps.synchronize(new Short2ObjectOpenHashMap<>());\n\n    public static final java.util.Map<Direction, net.minecraft.world.level.block.state.properties.EnumProperty<ConnectionType>> CONNECTION_PROPERTIES = new java.util.EnumMap<>(Direction.class);\n    static {\n        for (Direction d : Direction.values()) {\n            CONNECTION_PROPERTIES.put(d, net.minecraft.world.level.block.state.properties.EnumProperty.create(d.getSerializedName(), ConnectionType.class));\n        }\n    }\n",
+   "why": "vanilla multipart blockstates need per-direction connection properties"
+  },
+  {
+   "file": "mekanism/common/block/transmitter/BlockTransmitter.java",
+   "find": "        super(type, properties.strength(1, 6).pushReaction(PushReaction.IMMOVEABLE));\n    }\n",
+   "replace": "        super(type, properties.strength(1, 6).pushReaction(PushReaction.IMMOVEABLE));\n        BlockState def = defaultBlockState();\n        for (var p : CONNECTION_PROPERTIES.values()) {\n            def = def.setValue(p, ConnectionType.NONE);\n        }\n        registerDefaultState(def);\n    }\n\n    @Override\n    protected void createBlockStateDefinition(net.minecraft.world.level.block.state.StateDefinition.Builder<Block, BlockState> builder) {\n        super.createBlockStateDefinition(builder);\n        for (var p : CONNECTION_PROPERTIES.values()) {\n            builder.add(p);\n        }\n    }\n",
+   "why": "connection properties"
+  },
+  {
+   "file": "mekanism/common/tile/transmitter/TileEntityTransmitter.java",
+   "find": "    public static void tickServer(Level level, BlockPos pos, BlockState state, TileEntityTransmitter transmitter) {",
+   "replace": "    @Override\n    public void sendUpdatePacket() {\n        Level lvl = getLevel();\n        if (lvl != null && !lvl.isClientSide() && !isRemoved()) {\n            BlockState old = getBlockState();\n            BlockState updated = old;\n            for (Direction side : EnumUtils.DIRECTIONS) {\n                var prop = mekanism.common.block.transmitter.BlockTransmitter.CONNECTION_PROPERTIES.get(side);\n                if (updated.hasProperty(prop)) {\n                    updated = updated.setValue(prop, getTransmitter().getConnectionType(side));\n                }\n            }\n            if (updated != old) {\n                lvl.setBlock(getBlockPos(), updated, net.minecraft.world.level.block.Block.UPDATE_CLIENTS);\n            }\n        }\n        super.sendUpdatePacket();\n    }\n\n    public static void tickServer(Level level, BlockPos pos, BlockState state, TileEntityTransmitter transmitter) {",
+   "why": "sync connection properties to the block state"
+  },
+  {
+   "file": "mekanism/common/block/BlockEnergyCube.java",
+   "find": "    private static final VoxelShape[] bounds = new VoxelShape[256];\n",
+   "replace": "    private static final VoxelShape[] bounds = new VoxelShape[256];\n\n    public static final java.util.Map<RelativeSide, net.minecraft.world.level.block.state.properties.EnumProperty<TileEntityEnergyCube.CubeSideState>> SIDE_PROPERTIES = new java.util.EnumMap<>(RelativeSide.class);\n    static {\n        for (RelativeSide side : RelativeSide.VALUES) {\n            SIDE_PROPERTIES.put(side, net.minecraft.world.level.block.state.properties.EnumProperty.create(\"side_\" + side.getSerializedName(), TileEntityEnergyCube.CubeSideState.class));\n        }\n    }\n",
+   "why": "vanilla multipart blockstates need per-side port/led state properties (replaces the energy_cube_sided model data)"
+  },
+  {
+   "file": "mekanism/common/block/BlockEnergyCube.java",
+   "find": "        super(type, properties.strength(2, 2.4F).requiresCorrectToolForDrops().dynamicShape().mapColor(MapColor.DEEPSLATE));\n    }\n",
+   "replace": "        super(type, properties.strength(2, 2.4F).requiresCorrectToolForDrops().dynamicShape().mapColor(MapColor.DEEPSLATE));\n        BlockState def = defaultBlockState();\n        for (var p : SIDE_PROPERTIES.values()) {\n            def = def.setValue(p, TileEntityEnergyCube.CubeSideState.INACTIVE);\n        }\n        registerDefaultState(def);\n    }\n\n    @Override\n    protected void createBlockStateDefinition(net.minecraft.world.level.block.state.StateDefinition.Builder<net.minecraft.world.level.block.Block, BlockState> builder) {\n        super.createBlockStateDefinition(builder);\n        for (var p : SIDE_PROPERTIES.values()) {\n            builder.add(p);\n        }\n    }\n",
+   "why": "register the side state properties and their default"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityEnergyCube.java",
+   "find": "    public enum CubeSideState {\n        INACTIVE,//NB: EnergyCubeModel relies on this being ordinal 0\n        ACTIVE_LIT,\n        ACTIVE_UNLIT\n    }\n",
+   "replace": "    /// Mirrors [#getModelData()] into the block state properties of [mekanism.common.block.BlockEnergyCube#SIDE_PROPERTIES]\n    // so that vanilla multipart blockstates can pick the port/led models.\n    private void syncSideStates() {\n        net.minecraft.world.level.Level lvl = getLevel();\n        if (lvl == null || lvl.isClientSide() || isRemoved()) {\n            return;\n        }\n        ConfigInfo config = getConfig().getConfig(TransmissionType.ENERGY);\n        if (config == null) {\n            return;\n        }\n        BlockState old = getBlockState();\n        BlockState updated = old;\n        for (RelativeSide side : RelativeSide.VALUES) {\n            var prop = mekanism.common.block.BlockEnergyCube.SIDE_PROPERTIES.get(side);\n            if (!updated.hasProperty(prop)) {\n                continue;\n            }\n            CubeSideState state = CubeSideState.INACTIVE;\n            ISlotInfo slotInfo = config.getSlotInfo(side);\n            if (slotInfo != null) {\n                if (slotInfo.canOutput()) {\n                    state = CubeSideState.ACTIVE_LIT;\n                } else if (slotInfo.canInput()) {\n                    state = CubeSideState.ACTIVE_UNLIT;\n                }\n            }\n            updated = updated.setValue(prop, state);\n        }\n        if (updated != old) {\n            lvl.setBlock(getBlockPos(), updated, Block.UPDATE_CLIENTS);\n        }\n    }\n\n    @Override\n    public void sendUpdatePacket() {\n        syncSideStates();\n        super.sendUpdatePacket();\n    }\n\n    public enum CubeSideState implements net.minecraft.util.StringRepresentable {\n        INACTIVE,//NB: EnergyCubeModel relies on this being ordinal 0\n        ACTIVE_LIT,\n        ACTIVE_UNLIT;\n\n        @Override\n        public String getSerializedName() {\n            return switch (this) {\n                case INACTIVE -> \"none\";\n                case ACTIVE_LIT -> \"output\";\n                case ACTIVE_UNLIT -> \"input\";\n            };\n        }\n    }\n",
+   "why": "CubeSideState becomes a block state property value; sync it from the side config on every update packet"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityEnergyCube.java",
+   "find": "        boolean sendUpdatePacket = super.onUpdateServer(level);\n        chargeSlot.drainContainerIntoSlot(null);",
+   "replace": "        boolean sendUpdatePacket = super.onUpdateServer(level);\n        //Cheap safety net so the block state is correct after placing/loading even when no config change event fires\n        syncSideStates();\n        chargeSlot.drainContainerIntoSlot(null);",
+   "why": "initial sync of the side state properties"
+  },
+  {
+   "file": "mekanism/common/registries/MekanismDataComponents.java",
+   "find": "MekanismRegistries.MODULES.holderByNameCodec(), ByteBufCodecs",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.registry.HolderCodecs.byName(MekanismRegistries.MODULES), ByteBufCodecs",
+   "why": "holderByNameCodec cannot encode DeferredHolder (Unregistered holder error)"
+  },
+  {
+   "file": "mekanism/common/content/gear/Module.java",
+   "find": "MekanismRegistries.MODULES.holderByNameCodec().fieldOf(SerializationConstants.TYPE)",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.registry.HolderCodecs.byName(MekanismRegistries.MODULES).fieldOf(SerializationConstants.TYPE)",
+   "why": "holderByNameCodec cannot encode DeferredHolder (Unregistered holder error)"
+  },
+  {
+   "file": "mekanism/common/content/oredictionificator/OredictionificatorFilter.java",
+   "find": "registry.holderByNameCodec().fieldOf(SerializationConstants.SELECTED)",
+   "replace": "io.github.joelyeen.mekanismfabric.compat.registry.HolderCodecs.byName(registry).fieldOf(SerializationConstants.SELECTED)",
+   "why": "holderByNameCodec cannot encode DeferredHolder (Unregistered holder error)"
+  },
+  {
+   "file": "mekanism/common/entity/EntityRobit.java",
+   "find": "        output.store(SerializationConstants.OWNER_UUID, UUIDUtil.CODEC, getOwnerUUID());\n",
+   "replace": "        output.store(SerializationConstants.OWNER_UUID, UUIDUtil.CODEC, getOwnerUUID());\n        output.putString(SerializationConstants.OWNER_NAME, getOwnerName());\n",
+   "why": "NeoForge's UsernameCache is persisted, ours is empty after a reload: save the last known owner name"
+  },
+  {
+   "file": "mekanism/common/entity/EntityRobit.java",
+   "find": "        input.read(SerializationConstants.OWNER_UUID, UUIDUtil.CODEC).ifPresent(ownerUUID -> setOwnerUUID(ownerUUID, null));\n",
+   "replace": "        input.read(SerializationConstants.OWNER_UUID, UUIDUtil.CODEC).ifPresent(ownerUUID -> {\n            setOwnerUUID(ownerUUID, null);\n            String savedOwnerName = input.getStringOr(SerializationConstants.OWNER_NAME, \"\");\n            if (!savedOwnerName.isEmpty() && getOwnerName().startsWith(\"<\")) {\n                entityData.set(OWNER_NAME, savedOwnerName);\n            }\n        });\n",
+   "why": "restore the saved owner name when the username cache cannot resolve it yet"
+  },
+  {
+   "file": "mekanism/common/entity/EntityRobit.java",
+   "find": "    public void baseTick() {\n        if (!level().isClientSide()) {\n",
+   "replace": "    public void baseTick() {\n        if (!level().isClientSide()) {\n            if (tickCount % SharedConstants.TICKS_PER_SECOND == 0) {\n                Player ownerPlayer = getOwner();\n                if (ownerPlayer != null && !ownerPlayer.getName().getString().equals(getOwnerName())) {\n                    //Keep the owner name up to date once the owner is online (the name cache is empty after a reload)\n                    entityData.set(OWNER_NAME, ownerPlayer.getName().getString());\n                }\n            }\n",
+   "why": "refresh the owner name from the online owner"
+  },
+  {
+   "file": "mekanism/client/render/MekanismRenderer.java",
+   "find": "return tintSource.color(typedInstance.typeHolder().value().defaultFluidState().createLegacyBlock());",
+   "replace": "return io.github.joelyeen.mekanismfabric.compat.client.VanillaFluidColors.color(typedInstance.typeHolder().value(), tintSource);",
+   "why": "vanilla water's BlockTintSource.color(state) is white; its biome colour needs colorInWorld, so water tanks/gauges rendered white"
+  },
+  {
+   "file": "mekanism/common/registration/impl/FluidDeferredRegister.java",
+   "find": "speed *= (float) entity.getAttributeValue(NeoForgeMod.SWIM_SPEED);",
+   "replace": "speed *= (float) io.github.joelyeen.mekanismfabric.compat.fluids.FluidPhysics.swimSpeed(entity);",
+   "why": "the neoforge:swim_speed attribute is not attached to entity types here, getAttributeValue would throw"
+  },
+  {
+   "file": "mekanism/common/block/states/BlockStateHelper.java",
+   "find": "        if (block instanceof IStateStorage) {\n            properties.add(storageProperty);\n        }\n",
+   "replace": "        if (block instanceof IStateStorage) {\n            properties.add(storageProperty);\n        }\n        if (io.github.joelyeen.mekanismfabric.ctm.CtmConnections.has(block)) {\n            properties.addAll(io.github.joelyeen.mekanismfabric.ctm.CtmConnections.PROPERTIES);\n        }\n",
+   "why": "connected textures (replacement for the CTM mod): six per-direction neighbour connection properties on multiblock/casing blocks, see CtmConnections"
+  },
+  {
+   "file": "mekanism/common/block/states/BlockStateHelper.java",
+   "find": "        if (block instanceof IStateStorage) {\n            state = state.setValue(storageProperty, false);\n        }\n        return state;\n",
+   "replace": "        if (block instanceof IStateStorage) {\n            state = state.setValue(storageProperty, false);\n        }\n        state = io.github.joelyeen.mekanismfabric.ctm.CtmConnections.defaultState(state);\n        return state;\n",
+   "why": "connected textures: connection properties default to false (BooleanProperty defaults to true)"
+  },
+  {
+   "file": "mekanism/common/block/states/BlockStateHelper.java",
+   "find": "        if (state.getBlock() instanceof IStateFluidLoggable fluidLoggable) {\n            FluidState fluidState = world.getFluidState(pos);\n",
+   "replace": "        state = io.github.joelyeen.mekanismfabric.ctm.CtmConnections.forPlacement(state, world, pos);\n        if (state.getBlock() instanceof IStateFluidLoggable fluidLoggable) {\n            FluidState fluidState = world.getFluidState(pos);\n",
+   "why": "connected textures: compute the connections from the neighbours when placing"
+  },
+  {
+   "file": "mekanism/common/block/BlockMekanism.java",
+   "find": "        return super.updateShape(state, level, scheduledTickAccess, currentPos, facing, facingPos, facingState, random);\n    }\n\n    @Override\n    protected void affectNeighborsAfterRemoval",
+   "replace": "        state = io.github.joelyeen.mekanismfabric.ctm.CtmConnections.update(state, facing, facingState);\n        return super.updateShape(state, level, scheduledTickAccess, currentPos, facing, facingPos, facingState, random);\n    }\n\n    @Override\n    protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {\n        super.onPlace(state, level, pos, oldState, movedByPiston);\n        io.github.joelyeen.mekanismfabric.ctm.CtmConnections.scheduleRefresh(state, level, pos);\n    }\n\n    @Override\n    protected void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {\n        super.tick(state, level, pos, random);\n        io.github.joelyeen.mekanismfabric.ctm.CtmConnections.refresh(state, level, pos);\n    }\n\n    @Override\n    protected void affectNeighborsAfterRemoval",
+   "why": "connected textures: keep the connection property of the changed direction up to date (like a fence); onPlace/tick recompute all connections one tick after placement (setblock/fill/structure placement bypasses getStateForPlacement and neighbour order)"
+  },
+  {
+   "file": "mekanism/client/render/entity/RenderFlame.java",
+   "find": "        //state.scale = 0.8F + size;\n",
+   "replace": "        state.scale = 0.8F + size;\n",
+   "why": "restore upstream's flame growth (0.8 + (2*alpha)^2); the 26.3 TODO left it disabled so flames started at full size, closer to the face"
+  },
+  {
+   "file": "mekanism/client/render/entity/RenderFlame.java",
+   "find": "        poseStack.rotateDegrees(Axis.ZP, state.xRot);\n\n        poseStack.scale(state.scale, state.scale, state.scale);\n",
+   "replace": "        poseStack.rotateDegrees(Axis.ZP, state.xRot);\n        //The model extends ~0.7 blocks behind the entity position (arrow model: x from -12 to 4 px); shift it forward so the flame visibly starts at its spawn point\n        // in front of the player instead of overlapping the face (most noticeable in front-facing third person)\n        poseStack.translate(0.3F, 0.0F, 0.08F);\n        //model +Z is the player's right: nudge the flame slightly right (it looked a bit too far left)\n\n        poseStack.scale(state.scale, state.scale, state.scale);\n",
+   "why": "keep the flame model away from the player's face: shift forward along the flight direction"
+  },
+  {
+   "file": "mekanism/common/item/gear/ItemFlamethrower.java",
+   "find": "            player.startUsingItem(hand);\n            return InteractionResult.SUCCESS;\n",
+   "replace": "            player.startUsingItem(hand);\n            //CONSUME instead of SUCCESS: SUCCESS makes the client swing the arm (26.x InteractionResult.Success swing source), which looks wrong while firing\n            return InteractionResult.CONSUME;\n",
+   "why": "no arm swing when starting to fire the flamethrower"
+  },
+  {
+   "file": "mekanism/common/item/gear/ItemFlamethrower.java",
+   "find": "              .component(MekanismDataComponents.FLAMETHROWER_MODE, FlamethrowerMode.COMBAT)\n        );",
+   "replace": "              .component(MekanismDataComponents.FLAMETHROWER_MODE, FlamethrowerMode.COMBAT)\n              //No swing animation for interactions (using the flamethrower) in case something else still triggers one\n              .component(DataComponents.INTERACT_ANIMATION, new net.minecraft.world.item.component.SwingAnimation(net.minecraft.world.item.SwingAnimationType.NONE, 6))\n        );",
+   "why": "flamethrower interact swing animation type NONE"
+  },
+  {
+   "file": "mekanism/common/integration/MekanismHooks.java",
+   "find": "    public boolean isRecipeBookDisabled() {\n        for (BooleanSupplier recipeBookDisabledCheck : recipeBookDisabledChecks) {",
+   "replace": "    public boolean isRecipeBookDisabled() {\n        //The port's virtual recipe book is an inert stub (tools/overrides VirtualRecipeBookComponent), so its tab would only open an empty window.\n        // Disabling it also moves the xp containment tab up into the recipe book tab's spot, as upstream does when a recipe viewer replaces the book.\n        if (true) {\n            return true;\n        }\n        for (BooleanSupplier recipeBookDisabledCheck : recipeBookDisabledChecks) {",
+   "why": "recipe book is a stub: hide its tab (empty window) in machine/robit GUIs"
+  },
+  {
+   "file": "mekanism/common/recipe/MekanismRecipeType.java",
+   "find": "    private static RecipeMap getRecipeMap(@Nullable Level level) {",
+   "replace": "    /// On the client of an integrated server the client side recipe map can still be [RecipeMap#EMPTY] (event not delivered yet, or after a reset) while the server's is\n    /// complete. The input caches are shared by both sides and latch whatever they find first, so fall back to the integrated server's map instead of caching nothing.\n    private static RecipeMap clientOrIntegratedRecipes() {\n        RecipeMap clientMap = MekanismClient.clientRecipes();\n        if (clientMap == RecipeMap.EMPTY) {\n            MinecraftServer integrated = ServerLifecycleHooks.getCurrentServer();\n            if (integrated != null) {\n                return integrated.getRecipeManager().recipeMap();\n            }\n        }\n        return clientMap;\n    }\n\n    private static RecipeMap getRecipeMap(@Nullable Level level) {",
+   "why": "client recipe map fallback to the integrated server (shared static caches)"
+  },
+  {
+   "file": "mekanism/common/recipe/MekanismRecipeType.java",
+   "find": "            if (level.isClientSide()) {\n                return MekanismClient.clientRecipes();\n            }",
+   "replace": "            if (level.isClientSide()) {\n                return clientOrIntegratedRecipes();\n            }",
+   "why": "client recipe map fallback to the integrated server"
+  },
+  {
+   "file": "mekanism/common/recipe/MekanismRecipeType.java",
+   "find": "        else if (FMLEnvironment.getDist().isClient()) {\n            return MekanismClient.clientRecipes();",
+   "replace": "        else if (FMLEnvironment.getDist().isClient()) {\n            return clientOrIntegratedRecipes();",
+   "why": "client recipe map fallback to the integrated server"
+  },
+  {
+   "file": "mekanism/common/recipe/lookup/cache/AbstractInputRecipeCache.java",
+   "find": "        if (!initialized) {\n            initialized = true;\n            initCache(recipeType.getRecipes(world));\n        }",
+   "replace": "        if (!initialized) {\n            List<RecipeHolder<RECIPE>> recipes = recipeType.getRecipes(world);\n            //Do not latch an empty cache: the recipes may simply not be available yet (client recipe map not received, level not ready), and the caches are shared\n            // between the client and server so a lookup that happened too early would otherwise reject every input until the next reload\n            initialized = !recipes.isEmpty();\n            initCache(recipes);\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"recipe-cache-init:\" + recipeType.getRegistryName(), \"input recipe cache for {} initialised from {} recipe(s) (level {}), latched={}\", recipeType.getRegistryName(), recipes.size(), world == null ? \"null\" : world.isClientSide() ? \"client\" : \"server\", initialized);\n        }",
+   "why": "never latch an empty recipe cache (chemical tanks/slots validate via containsInput); diagnostics: recipe count per type on init"
+  },
+  {
+   "file": "mekanism/common/inventory/slot/UpgradeInventorySlot.java",
+   "find": "            Holder<Upgrade> upgradeType = itemType.get(IUpgradeHelper.INSTANCE.dataComponent());\n            return upgradeType != null && upgradeType.is(supportedTypes);",
+   "replace": "            Holder<Upgrade> upgradeType = itemType.get(IUpgradeHelper.INSTANCE.dataComponent());\n            boolean valid = upgradeType != null && upgradeType.is(supportedTypes);\n            if (!valid) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"upgrade-slot-reject\", \"{} rejected: holder={} kind={} supportedTag={}\", itemType, upgradeType,\n                      upgradeType == null ? null : upgradeType.kind(), supportedTypes);\n            }\n            return valid;",
+   "why": "diagnostics: why an upgrade is refused by the upgrade slot"
+  },
+  {
+   "file": "mekanism/common/network/to_server/PacketWindowSelect.java",
+   "find": "            container.setSelectedWindow(player.getUUID(), selectedWindow);",
+   "replace": "            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"window-select\", \"player {} selected window {}\", player.getName().getString(), selectedWindow);\n            container.setSelectedWindow(player.getUUID(), selectedWindow);",
+   "why": "diagnostics: server receives the selected GUI window (virtual upgrade slots depend on it)"
+  },
+  {
+   "file": "mekanism/common/content/gear/ModuleHelper.java",
+   "find": "        event.ifRegistry(Registries.ITEM, itemRegistry -> allModuleData = AllModuleData.fromDataMaps(itemRegistry));",
+   "replace": "        event.ifRegistry(Registries.ITEM, itemRegistry -> {\n            allModuleData = AllModuleData.fromDataMaps(itemRegistry);\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"module-data\", \"{}: {} module containers, {} supported module types\", event.getCause(),\n                  allModuleData.containers().size(), allModuleData.supportedContainers().size());\n        });",
+   "why": "diagnostics: module container data map result"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityModificationStation.java",
+   "find": "                        ModuleContainer container = ModuleHelper.get().getModuleContainer(containerAccess.getResource());\n                        if (container != null) {\n                            // make sure the container supports this module",
+   "replace": "                        ModuleContainer container = ModuleHelper.get().getModuleContainer(containerAccess.getResource());\n                        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"modstation\", \"container item={} isContainer={} container={} module={} energyPerTick={} stored={}\",\n                              containerAccess.getResource().getItem(), IModuleHelper.INSTANCE.isModuleContainer(containerAccess.getResource()), container != null,\n                              moduleResource.get(IModuleHelper.INSTANCE.dataComponent()), energyPerTick, energyContainer.getAmountAsLong());\n                        if (container != null) {\n                            // make sure the container supports this module",
+   "why": "diagnostics: modification station install state"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityModificationStation.java",
+   "find": "                            if (data != null && container.canInstall(containerAccess, data)) {",
+   "replace": "                            if (data == null || !container.canInstall(containerAccess, data)) {\n                                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"modstation-cannot-install\", \"module {} cannot be installed on {}: supported={}\", data,\n                                      containerAccess.getResource().getItem(), ModuleHelper.get().getSupported(containerAccess.getResource().getItem()).size());\n                            }\n                            if (data != null && container.canInstall(containerAccess, data)) {",
+   "why": "diagnostics: modification station canInstall failure"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityModificationStation.java",
+   "find": "            if (!moduleSlot.isEmpty() && !containerSlot.isEmpty()) {\n                int energyPerTick = energyContainer.getEnergyPerTick();",
+   "replace": "            if (!moduleSlot.isEmpty() && !containerSlot.isEmpty()) {\n                int energyPerTick = energyContainer.getEnergyPerTick();\n                if (energyContainer.getAmountAsLong() < energyPerTick) {\n                    io.github.joelyeen.mekanismfabric.compat.Diag.log(\"modstation-energy\", \"not enough energy: need {} per tick, have {}\", energyPerTick, energyContainer.getAmountAsLong());\n                }",
+   "why": "diagnostics: modification station energy"
+  },
+  {
+   "file": "mekanism/common/entity/EntityFlame.java",
+   "find": "Vec3 ownerPos = owner.getEyePosition().subtract(0, 0.1, 0);",
+   "replace": "//Fabric port: spawn the flame lower (eye - 0.4 instead of eye - 0.1) so in first person it leaves the flamethrower model instead of flying above it\n        Vec3 ownerPos = owner.getEyePosition().subtract(0, 0.4, 0);",
+   "why": "first person: the flame started higher than the held flamethrower (upstream spawns at eye - 0.1 but its first person pose/arm differs from 26.3's); lowering the spawn is purely positional"
+  },
+  {
+   "file": "mekanism/common/tile/component/TileComponentEjector.java",
+   "find": "        ResourceUtils.emit(caches, (IResourceContainer<RESOURCE>) container, ejectRate.getAsInt(), transaction);",
+   "replace": "        int emitted = ResourceUtils.emit(caches, (IResourceContainer<RESOURCE>) container, ejectRate.getAsInt(), transaction);\n        if ((Object) capability == Capabilities.CHEMICAL) {\n            int withHandler = 0;\n            for (BlockCapabilityCache<ResourceHandler<RESOURCE>, @Nullable Direction> cache : caches) {\n                if (cache.getCapability() != null) {\n                    withHandler++;\n                }\n            }\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-eject@\" + pos + (emitted > 0 ? \":ok\" : \":zero\"), \"tank at {} ejecting to sides {}: {} cache(s), {} with a chemical handler, tank holds {}, emitted {}\", pos, sides, caches.size(), withHandler, ((IResourceContainer<RESOURCE>) container).asStack(), emitted);\n        }",
+   "why": "diagnostics: chemical ejection from tanks/machines"
+  },
+  {
+   "file": "mekanism/common/tile/component/TileComponentEjector.java",
+   "find": "        if (outputData != null && !outputData.isEmpty()) {\n            BlockPos pos = tile.getBlockPos();",
+   "replace": "        if (type == TransmissionType.CHEMICAL && (outputData == null || outputData.isEmpty())) {\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-eject-none@\" + tile.getBlockPos(), \"ejecting is on at {} but nothing to eject: tanks empty, no OUTPUT side configured (facing {}), or tank eject filter\", tile.getBlockPos(), facing);\n        }\n        if (outputData != null && !outputData.isEmpty()) {\n            BlockPos pos = tile.getBlockPos();",
+   "why": "diagnostics: chemical ejection with no output"
+  },
+  {
+   "file": "mekanism/common/capabilities/proxy/ProxyResourceHandler.java",
+   "find": "return readOnlyInsert() ? 0 : handler.insert(index, resource, amount, transaction, AutomationType.handler(side));",
+   "replace": "if (readOnlyInsert()) {\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-proxy-insert-blocked\", \"insert of {} refused by the side configuration: side {} holder {}\", resource, side, holder.getClass().getSimpleName());\n            }\n            return 0;\n        }\n        return handler.insert(index, resource, amount, transaction, AutomationType.handler(side));",
+   "why": "diagnostics: chemical handler blocked by side/connection config"
+  },
+  {
+   "file": "mekanism/common/capabilities/proxy/ProxyResourceHandler.java",
+   "find": "return readOnlyInsert() ? 0 : handler.insert(resource, amount, transaction, AutomationType.handler(side));",
+   "replace": "if (readOnlyInsert()) {\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-proxy-insert-blocked\", \"insert of {} refused by the side configuration: side {} holder {}\", resource, side, holder.getClass().getSimpleName());\n            }\n            return 0;\n        }\n        return handler.insert(resource, amount, transaction, AutomationType.handler(side));",
+   "why": "diagnostics: chemical handler blocked by side/connection config"
+  },
+  {
+   "file": "mekanism/common/capabilities/proxy/ProxyResourceHandler.java",
+   "find": "return readOnlyExtract() ? 0 : handler.extract(index, resource, amount, transaction, AutomationType.handler(side));",
+   "replace": "if (readOnlyExtract()) {\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-proxy-extract-blocked\", \"extract of {} refused by the side configuration: side {} holder {}\", resource, side, holder.getClass().getSimpleName());\n            }\n            return 0;\n        }\n        return handler.extract(index, resource, amount, transaction, AutomationType.handler(side));",
+   "why": "diagnostics: chemical handler blocked by side/connection config"
+  },
+  {
+   "file": "mekanism/common/capabilities/proxy/ProxyResourceHandler.java",
+   "find": "return readOnlyExtract() ? 0 : handler.extract(resource, amount, transaction, AutomationType.handler(side));",
+   "replace": "if (readOnlyExtract()) {\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-proxy-extract-blocked\", \"extract of {} refused by the side configuration: side {} holder {}\", resource, side, holder.getClass().getSimpleName());\n            }\n            return 0;\n        }\n        return handler.extract(resource, amount, transaction, AutomationType.handler(side));",
+   "why": "diagnostics: chemical handler blocked by side/connection config"
+  },
+  {
+   "file": "mekanism/api/resource/BasicResourceContainer.java",
+   "find": "            //Fail if the type being inserted doesn't match our current stored type\n            return 0;",
+   "replace": "            //Fail if the type being inserted doesn't match our current stored type\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-insert-mismatch\", \"container holds {} x{}, refused {}\", current.resource(), current.amount(), resource);\n            }\n            return 0;",
+   "why": "diagnostics: chemical insert type mismatch"
+  },
+  {
+   "file": "mekanism/api/resource/BasicResourceContainer.java",
+   "find": "            //Note: We check directly against canInsert, as the capacity returns zero if isValid is false\n            return 0;",
+   "replace": "            //Note: We check directly against canInsert, as the capacity returns zero if isValid is false\n            if (resource instanceof mekanism.api.chemical.ChemicalResource) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-insert-refused\", \"{} x{} refused by {}: needed={} (capacity for it {}, stored {}) insertionRate={} canInsert={} valid={} automation={}\", resource, amount, getClass().getSimpleName(), needed, capacityAsLong(resource), currentStored, insertionRate, canInsert.test(resource, automationType), isValid(resource), automationType);\n            }\n            return 0;",
+   "why": "diagnostics: chemical insert refused"
+  },
+  {
+   "file": "mekanism/api/chemical/BasicChemicalTank.java",
+   "find": "        return getAttributeValidator().process(chemicalType) && super.isValid(chemicalType);",
+   "replace": "        boolean attributesOk = getAttributeValidator().process(chemicalType);\n        boolean valid = attributesOk && super.isValid(chemicalType);\n        if (!valid) {\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"chem-tank-invalid\", \"{} rejects {}: attributeValidator={} (false = chemical attribute needs validation) tankValidator/recipe filter={}\", getClass().getSimpleName(), chemicalType, attributesOk, attributesOk ? \"false\" : \"not checked\");\n        }\n        return valid;",
+   "why": "diagnostics: chemical tank validity"
+  },
+  {
+   "file": "mekanism/common/recipe/lookup/ISingleRecipeLookupHandler.java",
+   "find": "        return getRecipeType().getInputCache().containsInput(getLevel(), input);",
+   "replace": "        boolean contained = getRecipeType().getInputCache().containsInput(getLevel(), input);\n        if (!contained) {\n            io.github.joelyeen.mekanismfabric.compat.Diag.log(\"recipe-contains-false:\" + getClass().getSimpleName(), \"{} has no recipe for {} (level {})\", getClass().getSimpleName(), input, getLevel() == null ? \"null\" : getLevel().isClientSide() ? \"client\" : \"server\");\n        }\n        return contained;",
+   "why": "diagnostics: input validation by recipe lookup"
+  },
+  {
+   "file": "mekanism/common/lib/transmitter/DynamicBufferedResourceNetwork.java",
+   "find": "        return targets == null ? 0 : ResourceUtils.emit(targets, typeToSend, amountToSend, transaction);",
+   "replace": "        long emitted = targets == null ? 0 : ResourceUtils.emit(targets, typeToSend, amountToSend, transaction);\n        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"network-emit:\" + typeToSend.getClass().getSimpleName() + (emitted > 0 ? \":ok\" : \":zero\"), \"{} transmitters={} acceptors={} sending {} x{} emitted={}\", getClass().getSimpleName(), transmittersSize(), targets == null ? 0 : targets.size(), typeToSend, amountToSend, emitted);\n        return emitted;",
+   "why": "diagnostics: buffered network emission"
+  },
+  {
+   "file": "mekanism/common/lib/transmitter/DynamicBufferedResourceNetwork.java",
+   "find": "        if (container.isEmpty()) {\n            prevTransferAmount = 0;",
+   "replace": "        if (container.isEmpty()) {\n            if (transmittersSize() > 0) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"network-idle:\" + getClass().getSimpleName(), \"{} empty buffer: transmitters={} acceptorCount={}\", getClass().getSimpleName(), transmittersSize(), getAcceptorCount());\n            }\n            prevTransferAmount = 0;",
+   "why": "diagnostics: network acceptor count"
+  },
+  {
+   "file": "mekanism/common/content/network/transmitter/BufferedResourceTransmitter.java",
+   "find": "                        int extracted = connectedAcceptor.extract(receivedType, getAvailablePull(), transaction);",
+   "replace": "                        int extracted = connectedAcceptor.extract(receivedType, getAvailablePull(), transaction);\n                        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"transmitter-pull:\" + getClass().getSimpleName() + (extracted > 0 ? \":ok\" : \":zero\"), \"{} at {} pulling {} from side {}: extracted {} (acceptor {})\", getClass().getSimpleName(), getBlockPos(), receivedType, side, extracted, connectedAcceptor.getClass().getSimpleName());",
+   "why": "diagnostics: transmitter pulling"
+  },
+  {
+   "file": "mekanism/common/content/network/transmitter/BufferedResourceTransmitter.java",
+   "find": "                if (!receivedType.isEmpty()) {\n                    try (Transaction transaction = Transaction.openRoot()) {",
+   "replace": "                if (receivedType.isEmpty()) {\n                    io.github.joelyeen.mekanismfabric.compat.Diag.log(\"transmitter-pull-nothing:\" + getClass().getSimpleName(), \"{} at {} has a PULL side {} but the acceptor has nothing extractable from that side (side config must be OUTPUT/INPUT_OUTPUT)\", getClass().getSimpleName(), getBlockPos(), side);\n                }\n                if (!receivedType.isEmpty()) {\n                    try (Transaction transaction = Transaction.openRoot()) {",
+   "why": "diagnostics: transmitter pulling nothing"
+  },
+  {
+   "file": "mekanism/common/content/network/transmitter/Transmitter.java",
+   "find": "            return getAcceptorCache().getConnectedAcceptor(side) != null;\n        }\n        return false;",
+   "replace": "            boolean hasAcceptor = getAcceptorCache().getConnectedAcceptor(side) != null;\n            if (!hasAcceptor && tile != null) {\n                io.github.joelyeen.mekanismfabric.compat.Diag.log(\"acceptor-missing:\" + getClass().getSimpleName() + \":\" + tile.getClass().getSimpleName(), \"{} at {} found no handler on side {} of {} (side disabled in its config, or no capability)\", getClass().getSimpleName(), getBlockPos(), side, tile.getClass().getSimpleName());\n            }\n            return hasAcceptor;\n        }\n        return false;",
+   "why": "diagnostics: transmitter acceptor lookup failures"
+  },
+  {
+   "file": "mekanism/common/content/network/EnergyNetwork.java",
+   "find": "        return targets == null ? 0 : EnergyUtils.emit(targets, amountToSend, transaction);",
+   "replace": "        long emittedDiag = targets == null ? 0 : EnergyUtils.emit(targets, amountToSend, transaction);\n        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"energy-emit:\" + (emittedDiag > 0 ? \"ok\" : \"zero\"), \"EnergyNetwork transmitters={} acceptors={} buffer={} emitted={}\", transmittersSize(), targets == null ? 0 : targets.size(), amountToSend, emittedDiag);\n        return emittedDiag;",
+   "why": "diagnostics: energy network emission"
+  },
+  {
+   "file": "mekanism/common/content/network/HeatNetwork.java",
+   "find": "        meanTemp = newSumTemp / transmitters.size();",
+   "replace": "        meanTemp = newSumTemp / transmitters.size();\n        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"heat-tick\", \"HeatNetwork transmitters={} acceptors={} meanTemp={} transferred={} lost={}\", transmitters.size(), getAcceptorCount(), meanTemp, heatTransferred, heatLost);",
+   "why": "diagnostics: heat network tick"
+  },
+  {
+   "file": "mekanism/common/content/network/InventoryNetwork.java",
+   "find": "        super.commit();\n        // update the cache when the network has been changed",
+   "replace": "        super.commit();\n        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"inventory-network\", \"InventoryNetwork committed transmitters={} acceptors={}\", transmittersSize(), getAcceptorCount());\n        // update the cache when the network has been changed",
+   "why": "diagnostics: transporter network creation"
+  },
+  {
+   "file": "mekanism/common/content/network/FluidNetwork.java",
+   "find": "        tickEmit();\n    }",
+   "replace": "        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"fluid-network\", \"FluidNetwork transmitters={} acceptors={} buffered={}\", transmittersSize(), getAcceptorCount(), container.amountAsLong());\n        tickEmit();\n    }",
+   "why": "diagnostics: fluid network tick"
+  },
+  {
+   "file": "mekanism/common/content/network/EnergyNetwork.java",
+   "find": "        tickEmit();\n    }",
+   "replace": "        io.github.joelyeen.mekanismfabric.compat.Diag.log(\"energy-network\", \"EnergyNetwork transmitters={} acceptors={} buffered={}\", transmittersSize(), getAcceptorCount(), energyContainer.getAmountAsLong());\n        tickEmit();\n    }",
+   "why": "diagnostics: energy network tick"
+  },
+  {
+   "file": "mekanism/client/render/transmitter/TransmitterRenderState.java",
+   "find": "    public int[] modelTint = BlockModelRenderState.EMPTY_TINTS;\n",
+   "replace": "    public int[] modelTint = BlockModelRenderState.EMPTY_TINTS;\n    public net.minecraft.resources.@Nullable Identifier contentsTexture;\n    public mekanism.common.lib.transmitter.ConnectionType @Nullable [] contentsConnections;\n",
+   "why": "Fabric has no standalone OBJ model baking, so contents are drawn as cuboids (TransmitterContentsRenderer); state carries the sprite id and per-side connection types"
+  },
+  {
+   "file": "mekanism/client/render/transmitter/RenderTransmitterBase.java",
+   "find": "        state.contentsModel = TransmitterContentsManager.get().getBaked(connectionTypes, texture);\n",
+   "replace": "        state.contentsModel = TransmitterContentsManager.get().getBaked(connectionTypes, texture);\n        state.contentsTexture = texture;\n        state.contentsConnections = connectionTypes;\n",
+   "why": "feed the cuboid contents renderer (tube, cable, conductor)"
+  },
+  {
+   "file": "mekanism/client/render/transmitter/RenderTransmitterBase.java",
+   "find": "    public void submit(STATE state, PoseStack poseStack, SubmitNodeCollector nodeCollector, CameraRenderState camera) {\n",
+   "replace": "    public void submit(STATE state, PoseStack poseStack, SubmitNodeCollector nodeCollector, CameraRenderState camera) {\n        io.github.joelyeen.mekanismfabric.compat.client.TransmitterContentsRenderer.submit(state, poseStack, nodeCollector, camera);\n",
+   "why": "draw transmitter contents as cuboids since the baked contents model list is always empty on Fabric"
+  },
+  {
+   "file": "mekanism/client/render/transmitter/RenderMechanicalPipe.java",
+   "find": "        state.contentsModel = TransmitterContentsManager.get().getBaked(connectionContents, texture.contents().name());\n",
+   "replace": "        state.contentsModel = TransmitterContentsManager.get().getBaked(connectionContents, texture.contents().name());\n        state.contentsTexture = texture.contents().name();\n        state.contentsConnections = connectionContents;\n",
+   "why": "push/pull arms of the mechanical pipe are drawn by the cuboid contents renderer (null entries are skipped)"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "            try (Transaction transaction = Transaction.openRoot()) {\n                //TODO",
+   "replace": "            io.github.joelyeen.mekanismfabric.compat.ChargepadDiag.entities(worldPosition, entities, energyContainer.getEnergyPerTick());\n            try (Transaction transaction = Transaction.openRoot()) {\n                //TODO",
+   "why": "diag: log chargepad targets (rate limited)"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "                        if (chargeHandler(Capabilities.ITEM.getCapability(entity), energyToGive, transaction)) {",
+   "replace": "                        if (chargeHandler(entity, Capabilities.ITEM.getCapability(entity), energyToGive, transaction)) {",
+   "why": "diag: pass the entity so a missing player item handler can be logged"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "    private boolean chargeHandler(@Nullable ResourceHandler<ItemResource> itemHandler, int energyToGive, TransactionContext transaction) {\n        //Ensure that we have an item handler capability, because if for example the player is dead we will not\n        if (itemHandler != null) {",
+   "replace": "    private boolean chargeHandler(@Nullable LivingEntity entity, @Nullable ResourceHandler<ItemResource> itemHandler, int energyToGive, TransactionContext transaction) {\n        if (itemHandler == null && entity != null) {\n            io.github.joelyeen.mekanismfabric.compat.ChargepadDiag.noItemHandler(entity);\n        }\n        //Ensure that we have an item handler capability, because if for example the player is dead we will not\n        if (itemHandler != null) {",
+   "why": "diag: log missing item handler"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "chargeHandler(Mekanism.hooks.getCuriosInventory(entity), energyToGive, transaction)",
+   "replace": "chargeHandler(null, Mekanism.hooks.getCuriosInventory(entity), energyToGive, transaction)",
+   "why": "match the new chargeHandler signature"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "                int inserted = EnergyUtils.charge(internalEnergyHandler, ItemAccess.forHandlerIndex(itemHandler, slot), energyToGive, transaction);",
+   "replace": "                ItemAccess diagAccess = ItemAccess.forHandlerIndex(itemHandler, slot);\n                int inserted = EnergyUtils.charge(internalEnergyHandler, diagAccess, energyToGive, transaction);\n                io.github.joelyeen.mekanismfabric.compat.ChargepadDiag.stack(slot, itemHandler.getResource(slot), itemHandler.getResource(slot).isEmpty() ? null : Capabilities.ENERGY.getCapability(diagAccess), inserted);",
+   "why": "diag: per stack energy handler found/null and amount inserted"
+  },
+  {
+   "file": "mekanism/common/tile/TileEntityChargepad.java",
+   "find": "        return EnergyUtils.charge(internalEnergyHandler, energyHandler, energyToGive, transaction) > 0;",
+   "replace": "        int diagInserted = EnergyUtils.charge(internalEnergyHandler, energyHandler, energyToGive, transaction);\n        io.github.joelyeen.mekanismfabric.compat.ChargepadDiag.robit(null, energyHandler, diagInserted);\n        return diagInserted > 0;",
+   "why": "diag: log robit/entity energy handler"
+  },
+  {
+   "file": "mekanism/common/tile/machine/TileEntityIsotopicCentrifuge.java",
+   "find": "        outputSlot.drainTankIntoSlot(null);\n        return sendUpdatePacket;",
+   "replace": "        outputSlot.drainTankIntoSlot(null);\n        //Upstream snapshot bug: the other exponential machines (infuser, washer, ...) call this, the centrifuge never did so it never looked up or ran its recipe\n        updateAndProcessRecipe(level);\n        return sendUpdatePacket;",
+   "why": "Isotopic Centrifuge never processed its recipe: onUpdateServer lacks updateAndProcessRecipe(level) (upstream omission)"
+  },
+  {
+   "file": "mekanism/common/registries/MekanismCreativeTabs.java",
+   "find": "                      .forEach(holder -> output.accept(ContainerType.FLUID.getFilledVariant(MekanismBlocks.CREATIVE_FLUID_TANK.getItemHolder(), holder, null)));",
+   "replace": "                      .forEach(holder -> {\n                          io.github.joelyeen.mekanismfabric.compat.Diag.log(\"tab-fluid:\" + holder.getRegisteredName(), \"creative tab fluid tank for {} (type {}, descriptionId {}, texture fallback {})\", holder.getRegisteredName(), holder.value().getFluidType().getClass().getSimpleName(), holder.value().getFluidType().getDescriptionId(), io.github.joelyeen.mekanismfabric.compat.client.FluidTextureFallback.get(holder.value()) != null);\n                          output.accept(ContainerType.FLUID.getFilledVariant(MekanismBlocks.CREATIVE_FLUID_TANK.getItemHolder(), holder, null));\n                      });",
+   "why": "diag: which fluids the creative tab pre-fills (a tank named by a missing lang key / without texture)"
+  },
+  {
+   "file": "mekanism/client/render/transmitter/RenderThermodynamicConductor.java",
+   "find": "HeatUtils.getColorFromTemp(transmitter.getTemperature(), transmitter.getBaseColor())",
+   "replace": "HeatUtils.getColorFromTemp(Math.max(0, transmitter.getTemperature() - mekanism.api.heat.HeatAPI.AMBIENT_TEMP), transmitter.getBaseColor())",
+   "why": "getColorFromTemp expects the temperature above ambient (it adds AMBIENT_TEMP itself and uses temperature/1000 as the alpha), but the conductor's temperature is absolute, so a conductor at ambient temperature drew a brownish 'heated' core (alpha 0.3 of orange) as its resting look; pass the excess temperature so an idle conductor shows its plain base colour"
+  },
+  {
+   "file": "mekanism/common/tile/component/TileComponentConfig.java",
+   "find": "        Direction direction = side.getDirection(tile.getDirection());\n        sideChangedBasic(transmissionType, direction);\n        tile.sendUpdatePacket();",
+   "replace": "        Direction direction = side.getDirection(tile.getDirection());\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-change\", \"{} at {}: {} {} side now {} (facing {}, world direction {}, client {})\", tile.getClass().getSimpleName(), tile.getBlockPos(), transmissionType, side, getDataType(transmissionType, side), tile.getDirection(), direction, tile.getLevel() != null && tile.getLevel().isClientSide());\n        sideChangedBasic(transmissionType, direction);\n        tile.sendUpdatePacket();",
+   "why": "diagnostics: side config change applied on the server (all paths: GUI packets, configurator, config card, computers)"
+  },
+  {
+   "file": "mekanism/common/tile/component/TileComponentConfig.java",
+   "find": "        tile.markForSave();\n        //And invalidate any \"listeners\"",
+   "replace": "        tile.markForSave();\n        if (tile.getLevel() != null) {\n            io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-invalidate\", \"{} at {}: {} capability invalidated for world side {}, {} cache(s) tracked at the position, {} config listener(s)\", tile.getClass().getSimpleName(), tile.getBlockPos(), transmissionType, direction, io.github.joelyeen.mekanismfabric.compat.capabilities.CapabilityInvalidation.trackedCount(tile.getLevel(), tile.getBlockPos()), configChangeListeners.getOrDefault(transmissionType, Collections.emptyList()).size());\n        }\n        //And invalidate any \"listeners\"",
+   "why": "diagnostics: capability invalidation after a side config change"
+  },
+  {
+   "file": "mekanism/common/network/to_server/configuration_update/PacketSideData.java",
+   "find": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);",
+   "replace": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-packet\", \"side_data from {} for {}: {} {} side {} -> {}\", context.player().getName().getString(), pos, transmission, clickType, inputSide, configComponent == null ? \"REJECTED (no block entity, no access or not configurable)\" : \"accepted\");",
+   "why": "diagnostics: side data packet received on the server"
+  },
+  {
+   "file": "mekanism/common/network/to_server/configuration_update/PacketBatchConfiguration.java",
+   "find": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);",
+   "replace": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-packet\", \"batch_configuration from {} for {}: {} -> {} {}\", context.player().getName().getString(), pos, transmission == null ? \"all types\" : transmission, targetType, configComponent == null ? \"REJECTED (no block entity, no access or not configurable)\" : \"accepted\");",
+   "why": "diagnostics: batch (clear all) packet received on the server"
+  },
+  {
+   "file": "mekanism/common/network/to_server/configuration_update/PacketEjectConfiguration.java",
+   "find": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);",
+   "replace": "        TileComponentConfig configComponent = PacketUtils.config(context, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-packet\", \"eject_configuration from {} for {}: {} -> {}\", context.player().getName().getString(), pos, transmission, configComponent == null ? \"REJECTED (no block entity, no access or not configurable)\" : \"accepted, ejecting was \" + (configComponent.getConfig(transmission) != null && configComponent.getConfig(transmission).isEjecting()));",
+   "why": "diagnostics: eject toggle packet received on the server"
+  },
+  {
+   "file": "mekanism/common/network/to_server/configuration_update/PacketEjectColor.java",
+   "find": "        TileComponentEjector ejector = PacketUtils.ejector(context, pos);",
+   "replace": "        TileComponentEjector ejector = PacketUtils.ejector(context, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-packet\", \"eject_color from {} for {}: {} -> {}\", context.player().getName().getString(), pos, clickType, ejector == null ? \"REJECTED\" : \"accepted\");",
+   "why": "diagnostics: eject colour packet"
+  },
+  {
+   "file": "mekanism/common/network/to_server/configuration_update/PacketInputColor.java",
+   "find": "        TileComponentEjector ejector = PacketUtils.ejector(context, pos);",
+   "replace": "        TileComponentEjector ejector = PacketUtils.ejector(context, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"side-config-packet\", \"input_color from {} for {}: {} side {} -> {}\", context.player().getName().getString(), pos, clickType, inputSide, ejector == null ? \"REJECTED\" : \"accepted\");",
+   "why": "diagnostics: input colour packet"
+  },
+  {
+   "file": "mekanism/common/network/PacketUtils.java",
+   "find": "        if (blockEntity != null && IBlockSecurityUtils.INSTANCE.canAccess(player, player.level(), pos, blockEntity)) {\n            return blockEntity;\n        }\n        return null;",
+   "replace": "        if (blockEntity != null && IBlockSecurityUtils.INSTANCE.canAccess(player, player.level(), pos, blockEntity)) {\n            return blockEntity;\n        }\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"packet-block-entity-denied\", \"packet from {} for {} dropped: {}\", player.getName().getString(), pos, blockEntity == null ? \"no block entity at that position\" : \"security denies access to \" + blockEntity.getClass().getSimpleName());\n        return null;",
+   "why": "diagnostics: GUI packet dropped because there is no block entity or security denied access"
+  },
+  {
+   "file": "mekanism/common/item/ItemConfigurator.java",
+   "find": "        Direction side = context.getClickedFace();\n        BlockEntity tile = WorldUtils.getTileEntity(level, pos);",
+   "replace": "        Direction side = context.getClickedFace();\n        BlockEntity tile = WorldUtils.getTileEntity(level, pos);\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"configurator-useOn\", \"configurator useOn ({}) by {} at {} side {}: mode {}, sneaking {}, block entity {}\", level.isClientSide() ? \"client\" : \"server\", player.getName().getString(), pos, side, getMode(context.getItemInHand()), player.isShiftKeyDown(), tile == null ? \"none\" : tile.getClass().getSimpleName());",
+   "why": "diagnostics: configurator entry"
+  },
+  {
+   "file": "mekanism/common/lib/transmitter/acceptor/AcceptorCache.java",
+   "find": "                    transmitter.markDirtyAcceptor(side);",
+   "replace": "                    io.github.joelyeen.mekanismfabric.compat.Diag.event(\"acceptor-invalidated\", \"transmitter at {}: capability on side {} changed, marking acceptor dirty (network re-fetch on next tick)\", transmitter.getBlockPos(), side);\n                    transmitter.markDirtyAcceptor(side);",
+   "why": "diagnostics: acceptor cache invalidation listener"
+  },
+  {
+   "file": "mekanism/common/lib/transmitter/acceptor/NetworkAcceptorCache.java",
+   "find": "        transmitter.refreshAcceptorConnections(side);\n        ACCEPTOR acceptor = transmitter.canConnectToAcceptor(side) ? transmitter.getAcceptor(side) : null;",
+   "replace": "        transmitter.refreshAcceptorConnections(side);\n        ACCEPTOR acceptor = transmitter.canConnectToAcceptor(side) ? transmitter.getAcceptor(side) : null;\n        io.github.joelyeen.mekanismfabric.compat.Diag.event(\"acceptor-refetch\", \"transmitter at {} side {}: acceptor re-fetched, {} (connection type {})\", transmitter.getBlockPos(), side, acceptor == null ? \"none\" : acceptor.getClass().getSimpleName(), transmitter.getConnectionType(side));",
+   "why": "diagnostics: acceptor re-fetch"
+  },
+  {
+   "file": "mekanism/common/tile/base/CapabilityTileEntity.java",
+   "find": "    public final void invalidateCapability(BlockCapability<?, @Nullable Direction> capability, @Nullable Direction side) {\n        capabilityCache.invalidate(capability, side);\n        invalidateCapabilities();\n    }",
+   "replace": "    /// Marks the bounding block positions of this tile as having invalid caps. Neighbours of a bounding block (pipes next to the top half of a tall machine) query\n    /// the bounding block's capabilities, and upstream only invalidated those on a full invalidation, so a side config change never reached them.\n    private void invalidateBoundingCapabilities() {\n        if (level != null) {\n            BlockState state = getBlockState();\n            AttributeHasBounding attribute = Attribute.get(state, AttributeHasBounding.class);\n            if (attribute != null) {\n                attribute.handle(level, worldPosition, state, null, (world, pos, _) -> {\n                    world.invalidateCapabilities(pos);\n                    return true;\n                });\n            }\n        }\n    }\n\n    public final void invalidateCapability(BlockCapability<?, @Nullable Direction> capability, @Nullable Direction side) {\n        capabilityCache.invalidate(capability, side);\n        invalidateCapabilities();\n        invalidateBoundingCapabilities();\n    }",
+   "why": "side config changes must also invalidate the bounding blocks of multi block machines (neighbouring transmitters cache the bounding block's capability)"
+  },
+  {
+   "file": "mekanism/common/tile/base/CapabilityTileEntity.java",
+   "find": "        capabilityCache.invalidateAll(capability);\n        invalidateCapabilities();\n    }",
+   "replace": "        capabilityCache.invalidateAll(capability);\n        invalidateCapabilities();\n        invalidateBoundingCapabilities();\n    }",
+   "why": "same, invalidateCapabilityAll"
+  },
+  {
+   "file": "mekanism/common/tile/base/CapabilityTileEntity.java",
+   "find": "            capabilityCache.invalidateAll(capability);\n        }\n        invalidateCapabilities();\n    }",
+   "replace": "            capabilityCache.invalidateAll(capability);\n        }\n        invalidateCapabilities();\n        invalidateBoundingCapabilities();\n    }",
+   "why": "same, invalidateCapabilitiesAll"
+  },
+  {
+   "file": "mekanism/common/util/MekanismUtils.java",
+   "find": ".create(LootContextParamSets.CONTAINER_PROCESS)",
+   "replace": ".create(NeoForgeLootContextParams.CONTAINER_PROCESS)",
+   "why": "NeoForge adds neoforge:queried_stack to vanilla CONTAINER_PROCESS; vanilla's builder rejects it ('Parameters not allowed in this parameter set'), so use the compat key set that allows it"
+  },
+  {
+   "file": "mekanism/common/block/states/BlockStateHelper.java",
+   "find": "            state = fluidLoggable.setState(state, fluidState.getType());\n        } else if (state.getBlock() instanceof SimpleWaterloggedBlock) {",
+   "replace": "            state = fluidLoggable.setState(state, fluidState.getType());\n            io.github.joelyeen.mekanismfabric.compat.Diag.event(\"fluidlog-place\", \"placing {} at {} in fluid {} (empty={}): fluid_logged -> {}, state fluid {}\",\n                  state.getBlock(), pos, fluidState.getType(), fluidState.isEmpty(), state.getValue(fluidLoggable.getFluidLoggedProperty()), state.getFluidState().getType());\n        } else if (state.getBlock() instanceof SimpleWaterloggedBlock) {",
+   "why": "diagnostics for fluid logging on placement (heat generator in lava): shows the fluid found at the placement position and the resulting fluid_logged value"
+  },
+  {
+   "file": "mekanism/common/block/BlockMekanism.java",
+   "find": "    @Override\n    public void onBlockExploded(BlockState state, ServerLevel world, BlockPos pos, Explosion explosion) {\n        AttributeMultiblock multiblockAttribute = Attribute.get(state, AttributeMultiblock.class);\n        if (multiblockAttribute != null && explosion instanceof MeltdownExplosion meltdown) {\n            MultiblockData multiblock = multiblockAttribute.getMultiblock(world, pos, meltdown.getMultiblockID());\n            if (multiblock != null) {\n                multiblock.meltdownHappened(world);\n            }\n        }\n        super.onBlockExploded(state, world, pos, explosion);\n    }\n",
+   "replace": "    @Override\n    protected void onExplosionHit(BlockState state, ServerLevel world, BlockPos pos, Explosion explosion, java.util.function.BiConsumer<net.minecraft.world.item.ItemStack, BlockPos> dropConsumer) {\n        //Note: NeoForge's Block#onBlockExploded is never called on Fabric; vanilla's onExplosionHit runs before the block (and its block entity) is removed, which\n        // is the point at which the multiblock still has to be looked up\n        if (!state.isAir() && explosion.getBlockInteraction() != Explosion.BlockInteraction.TRIGGER_BLOCK) {\n            AttributeMultiblock multiblockAttribute = Attribute.get(state, AttributeMultiblock.class);\n            if (multiblockAttribute != null && explosion instanceof MeltdownExplosion meltdown) {\n                MultiblockData multiblock = multiblockAttribute.getMultiblock(world, pos, meltdown.getMultiblockID());\n                if (multiblock != null) {\n                    multiblock.meltdownHappened(world);\n                }\n            }\n        }\n        super.onExplosionHit(state, world, pos, explosion, dropConsumer);\n    }\n",
+   "why": "NeoForge's Block#onBlockExploded is never invoked by vanilla's ServerExplosion, so MultiblockData#meltdownHappened (radiation release, reactor reset) never ran after a fission meltdown; vanilla's onExplosionHit runs before the block entity is removed, equivalent hook point"
+  },
+  {
+   "file": "mekanism/common/CommonPlayerTracker.java",
+   "find": "            if (MekanismConfig.general.enableAlphaWarning.getAsBoolean()) {\n                player.sendSystemMessage(ALPHA_WARNING);\n            }\n",
+   "replace": "",
+   "why": "The Fabric port does not show Mekanism's upstream 'currently in alpha' chat warning when joining a world (it appeared twice)"
+  }
+ ],
+ "exclude": [
+  "mekanism/api/datagen/",
+  "mekanism/client/gui/recipe_book/MekanismOverlayRecipeButton.java",
+  "mekanism/client/gui/recipe_book/MekanismRecipeButton.java",
+  "mekanism/client/gui/recipe_book/MekanismRecipeBookTabButton.java",
+  "mekanism/client/model/blockstate/TransmitterBlockStateModel.java",
+  "mekanism/client/model/blockstate/QIORedstoneAdapterModel.java",
+  "mekanism/client/model/blockstate/QIODriveArrayBlockStateModel.java",
+  "mekanism/client/model/blockstate/HolidayBasedModelSelector.java",
+  "mekanism/client/model/blockstate/EnergyCubeModel.java",
+  "mekanism/client/model/item/QIODriveArrayItemModel.java",
+  "mekanism/client/model/item/ComponentItemModel.java",
+  "mekanism/client/model/energycube/"
+ ]
+}

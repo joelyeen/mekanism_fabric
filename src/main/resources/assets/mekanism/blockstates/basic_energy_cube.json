@@ -1,0 +1,1119 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "down"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic"
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/basic",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_front": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_front": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_front": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/front_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_left": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_left": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_left": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/left_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_right": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_right": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_right": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/right_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_back": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_back": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_back": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/back_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_top": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_top": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_top": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/top_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_bottom": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_bottom": "input"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side_bottom": "output"
+      },
+      "apply": {
+        "model": "mekanism:block/energy_cube/part/bottom_output",
+        "y": 270
+      }
+    }
+  ]
+}

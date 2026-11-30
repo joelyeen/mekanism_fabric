@@ -1,0 +1,196 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "down": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_down"
+      }
+    },
+    {
+      "when": {
+        "up": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_up"
+      }
+    },
+    {
+      "when": {
+        "north": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_north"
+      }
+    },
+    {
+      "when": {
+        "south": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_south"
+      }
+    },
+    {
+      "when": {
+        "west": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_west"
+      }
+    },
+    {
+      "when": {
+        "east": "none"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/cap_east"
+      }
+    },
+    {
+      "when": {
+        "down": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_down"
+      }
+    },
+    {
+      "when": {
+        "up": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_up"
+      }
+    },
+    {
+      "when": {
+        "north": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_north"
+      }
+    },
+    {
+      "when": {
+        "south": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_south"
+      }
+    },
+    {
+      "when": {
+        "west": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_west"
+      }
+    },
+    {
+      "when": {
+        "east": "normal"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/normal_east"
+      }
+    },
+    {
+      "when": {
+        "down": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_down"
+      }
+    },
+    {
+      "when": {
+        "up": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_up"
+      }
+    },
+    {
+      "when": {
+        "north": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_north"
+      }
+    },
+    {
+      "when": {
+        "south": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_south"
+      }
+    },
+    {
+      "when": {
+        "west": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_west"
+      }
+    },
+    {
+      "when": {
+        "east": "pull"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/pull_east"
+      }
+    },
+    {
+      "when": {
+        "down": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_down"
+      }
+    },
+    {
+      "when": {
+        "up": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_up"
+      }
+    },
+    {
+      "when": {
+        "north": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_north"
+      }
+    },
+    {
+      "when": {
+        "south": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_south"
+      }
+    },
+    {
+      "when": {
+        "west": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_west"
+      }
+    },
+    {
+      "when": {
+        "east": "push"
+      },
+      "apply": {
+        "model": "mekanism:block/transmitter/part/diversion_transporter/push_east"
+      }
+    }
+  ]
+}

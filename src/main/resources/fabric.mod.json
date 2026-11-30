@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "mekanism",
+  "version": "${version}",
+  "name": "Mekanism (Fabric Port)",
+  "description": "An unofficial Fabric port of Mekanism, the tech mod for machines, energy and chemical processing.",
+  "authors": [
+    "joelyeen"
+  ],
+  "contributors": [
+    "Mekanism contributors (original mod)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/joelyeen/mekanism_fabric",
+    "sources": "https://github.com/joelyeen/mekanism_fabric",
+    "issues": "https://github.com/joelyeen/mekanism_fabric/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/mekanism/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.joelyeen.mekanismfabric.Mekanism"
+    ],
+    "client": [
+      "io.github.joelyeen.mekanismfabric.client.MekanismClient"
+    ]
+  },
+  "accessWidener": "mekanism.accesswidener",
+  "mixins": [
+    "mekanism.mixins.json"
+  ],
+  "custom": {
+    "loom:injected_interfaces": {
+      "net/minecraft/core/HolderLookup$RegistryLookup": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IRegistryLookupExtension<TT;>"
+      ],
+      "net/minecraft/client/gui/GuiGraphicsExtractor": [
+        "io/github/joelyeen/mekanismfabric/compat/client/inject/IGuiGraphicsExtractorExtension"
+      ],
+      "net/minecraft/client/renderer/entity/state/EntityRenderState": [
+        "io/github/joelyeen/mekanismfabric/compat/client/inject/IEntityRenderStateExtension"
+      ],
+      "net/minecraft/client/renderer/block/dispatch/BlockStateModel": [
+        "io/github/joelyeen/mekanismfabric/compat/client/inject/IBlockStateModelExtension"
+      ],
+      "net/minecraft/world/inventory/Slot": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/ISlotExtension"
+      ],
+      "net/minecraft/client/renderer/OrderedSubmitNodeCollector": [
+        "io/github/joelyeen/mekanismfabric/compat/client/inject/ISubmitNodeCollectorExtension"
+      ],
+      "net/minecraft/client/KeyMapping": [
+        "io/github/joelyeen/mekanismfabric/compat/client/inject/IKeyMappingExtension"
+      ],
+      "net/minecraft/world/MenuProvider": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IMenuProviderExtension"
+      ],
+      "net/minecraft/client/renderer/blockentity/BlockEntityRenderer": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBlockEntityRendererExtension<TT;>"
+      ],
+      "net/minecraft/world/item/crafting/Ingredient": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IIngredientExtension"
+      ],
+      "net/minecraft/core/Registry": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IRegistryExtension<TT;>"
+      ],
+      "net/minecraft/world/level/chunk/ChunkAccess": [
+        "io/github/joelyeen/mekanismfabric/compat/attachment/inject/IAttachmentHolder"
+      ],
+      "net/minecraft/world/level/Level": [
+        "io/github/joelyeen/mekanismfabric/compat/capabilities/inject/ICapabilityLevel",
+        "io/github/joelyeen/mekanismfabric/compat/attachment/inject/IAttachmentHolder",
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/ILevelExtension"
+      ],
+      "net/minecraft/world/level/block/entity/BlockEntity": [
+        "io/github/joelyeen/mekanismfabric/compat/capabilities/inject/ICapabilityBlockEntity",
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBlockEntityExtension",
+        "io/github/joelyeen/mekanismfabric/compat/attachment/inject/IAttachmentHolder"
+      ],
+      "net/minecraft/world/entity/Entity": [
+        "io/github/joelyeen/mekanismfabric/compat/capabilities/inject/ICapabilityEntity",
+        "io/github/joelyeen/mekanismfabric/compat/attachment/inject/IAttachmentHolder",
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IEntityExtension"
+      ],
+      "net/minecraft/world/level/block/Block": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBlockExtension"
+      ],
+      "net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBlockStateExtension"
+      ],
+      "net/minecraft/world/entity/LivingEntity": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/ILivingEntityExtension"
+      ],
+      "net/minecraft/world/level/material/Fluid": [
+        "io/github/joelyeen/mekanismfabric/compat/fluids/inject/IFluidExtension"
+      ],
+      "net/minecraft/world/item/Item": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IItemExtension"
+      ],
+      "net/minecraft/world/item/ItemStack": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IItemStackExtension"
+      ],
+      "net/minecraft/core/component/DataComponentGetter": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IDataComponentGetterExtension"
+      ],
+      "net/minecraft/core/component/DataComponentMap$Builder": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IDataComponentMapBuilderExtension"
+      ],
+      "net/minecraft/core/component/DataComponentPatch$Builder": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IDataComponentPatchBuilderExtension"
+      ],
+      "net/minecraft/world/item/Item$Properties": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IItemPropertiesExtension"
+      ],
+      "net/minecraft/core/Holder": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IHolderExtension<TT;>"
+      ],
+      "net/minecraft/world/level/material/FluidState": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IFluidStateExtension"
+      ],
+      "net/minecraft/world/item/TooltipFlag": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/ITooltipFlagExtension"
+      ],
+      "net/minecraft/world/item/Item$TooltipContext": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/ITooltipContextExtension"
+      ],
+      "net/minecraft/core/component/DataComponentPatch": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IDataComponentPatchExtension"
+      ],
+      "net/minecraft/world/level/storage/ValueInput": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IValueInputExtension"
+      ],
+      "net/minecraft/world/level/storage/ValueOutput": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IValueOutputExtension"
+      ],
+      "net/minecraft/core/HolderLookup$Provider": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IHolderLookupProviderExtension"
+      ],
+      "net/minecraft/world/item/component/BlocksAttacks": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBlocksAttacksExtension"
+      ],
+      "net/minecraft/world/level/block/BucketPickup": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IBucketPickupExtension"
+      ],
+      "net/minecraft/world/entity/EntityType": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IEntityTypeExtension"
+      ],
+      "net/minecraft/world/item/crafting/RecipeAccess": [
+        "io/github/joelyeen/mekanismfabric/compat/common/inject/IRecipeAccessExtension"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
