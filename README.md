@@ -24,12 +24,12 @@ NeoForge APIs Mekanism relies on (event buses, capabilities, transfer/transactio
 `src/main/java/io/github/joelyeen/mekanismfabric`. Resources are converted from upstream by `tools/sync-resources.sh`.
 
 Do not edit `ported/java` by hand. See `docs/PORTING.md` for the full workflow, the design decisions of every round,
-and `docs/event-audit.md` for NeoForge events that are not posted yet.
+
 
 Regenerate after changing patches/overrides:
 
 ```
-python3 -I tools/port.py --upstream /path/to/Mekanism --out ported/java --report docs/gap-report.md
+python3 -I tools/port.py --upstream /path/to/Mekanism --out ported/java
 ```
 
 ## Status

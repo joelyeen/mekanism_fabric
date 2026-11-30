@@ -5,7 +5,7 @@ Port Mekanism (NeoForge) sources into Fabric-ready sources.
 What it does
   1. Copies the upstream Java sources into an output folder (default: build/ported/java).
   2. Rewrites NeoForge imports to the compat-layer classes listed in tools/rewrites.json.
-  3. Writes a gap report (docs/gap-report.md) listing every NeoForge class that is still imported,
+  3. Writes a gap report (build/port-report.md) listing every NeoForge class that is still imported,
      how often, and how many files are already free of NeoForge imports.
 
 It never modifies the upstream checkout, and it is safe to re-run whenever upstream or the compat layer changes.
@@ -177,7 +177,7 @@ def main():
     ap.add_argument("--src", action="append", default=[], help="extra/explicit source root (repeatable)")
     ap.add_argument("--out", default=str(ROOT / "build" / "ported" / "java"))
     ap.add_argument("--rules", default=str(HERE / "rewrites.json"))
-    ap.add_argument("--report", default=str(ROOT / "docs" / "gap-report.md"))
+    ap.add_argument("--report", default=str(ROOT / "build" / "port-report.md"))
     ap.add_argument("--report-only", action="store_true", help="do not write ported sources, only the report")
     args = ap.parse_args()
 
